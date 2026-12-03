@@ -1,5 +1,5 @@
 /* school.js: 이 저장소의 학교 설정. 엔진 파일은 지거국, 국립대 *-rpg 저장소가 같고 학교마다 다른 것은 이 파일, content/*.json, tools/site.json, campus.json 뿐이다.
-   지금 campus.json 과 start 는 공용 뼈대(경북대 지도)를 임시로 쓴다. 실제 캠퍼스 지도를 맞출 때 start, yaw, quests 를 함께 바꾼다. */
+   start 는 정문 안 대학로(tools/site.json origin 기준 미터), yaw 는 캠퍼스 안쪽(북서). allGoals 는 건물 발견 퀘스트 목표(OSM 건물이 적어 낮춤). */
 window.SCHOOL = {
  "id": "kumoh",
  "short": [
@@ -15,10 +15,10 @@ window.SCHOOL = {
   "Gumi campus"
  ],
  "start": [
-  320,
-  581
+  312,
+  378
  ],
- "yaw": -2.567,
+ "yaw": -2.52,
  "titles": [
   [
    1,
@@ -37,8 +37,8 @@ window.SCHOOL = {
   ],
   [
    8,
-   "연못 벤치 단골",
-   "Pond Bench Regular"
+   "금오지 벤치 단골",
+   "Geumoji Pond Bench Regular"
   ],
   [
    12,
@@ -47,8 +47,8 @@ window.SCHOOL = {
   ],
   [
    16,
-   "연구실 야행성",
-   "Lab Night Owl"
+   "풍동실험장 야행성",
+   "Wind Tunnel Night Owl"
   ],
   [
    20,
@@ -67,6 +67,16 @@ window.SCHOOL = {
   ]
  ],
  "quests": [
+  {
+   "id": "eng3",
+   "t": [
+    "공학관 세 곳(디지털관, 테크노관, 글로벌관)",
+    "Three engineering halls (Digital, Techno, Global)"
+   ],
+   "rx": "디지털관|테크노관|글로벌관",
+   "goal": 3,
+   "xp": 100
+  },
   {
    "id": "lib",
    "t": [
@@ -116,9 +126,33 @@ window.SCHOOL = {
    "kind": "dorm",
    "goal": 3,
    "xp": 80
+  },
+  {
+   "id": "res",
+   "t": [
+    "푸름관과 오름관 네 동 둘러보기",
+    "Tour four Pureum and Oreum dorm buildings"
+   ],
+   "rx": "푸름관|오름관",
+   "goal": 4,
+   "xp": 90
+  },
+  {
+   "id": "startup",
+   "t": [
+    "산학협력관, 에디슨관, 벤처창업관 들르기",
+    "Visit the industry, Edison and startup buildings"
+   ],
+   "rx": "산학협력관|에디슨관|벤처창업관",
+   "goal": 3,
+   "xp": 100
   }
  ],
- "testBuilding": "본관"
+ "testBuilding": "학생회관",
+ "allGoals": [
+  20,
+  32
+ ]
 };
 document.documentElement.style.setProperty("--c1", "#00468c");
 document.documentElement.style.setProperty("--c2", "#e60012");

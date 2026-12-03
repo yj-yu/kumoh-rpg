@@ -1,29 +1,28 @@
 {
- "_note": "임시: 공용 뼈대(경북대 대구캠퍼스) 지도 설정. 실제 캠퍼스로 맞출 때 name, origin, bbox, campus_way 를 바꾸고 fetch_osm.py, build_campus.py 를 다시 돌린다.",
  "school": "국립금오공과대학교",
  "school_en": "Kumoh National Institute of Technology",
- "name": "경북대학교 대구캠퍼스",
- "name_en": "Kyungpook National University, Daegu campus",
+ "name": "국립금오공과대학교 구미캠퍼스",
+ "name_en": "Kumoh National Institute of Technology, Gumi campus",
  "origin": [
-  128.6104,
-  35.8905
+  128.3916,
+  36.1452
  ],
  "bbox": [
-  128.5999,
-  35.8815,
-  128.6208,
-  35.8994
+  128.381,
+  36.137,
+  128.402,
+  36.1535
  ],
  "tiles": [
   3,
   3
  ],
  "campus_relation": null,
- "campus_way": 224705986,
+ "campus_way": 234847049,
  "kinds": [
   [
    "dorm",
-   "생활관|기숙사|학사|BTL|dormitory"
+   "생활관|기숙사|푸름관|오름관|학사|BTL|dormitory"
   ],
   [
    "food",
@@ -35,7 +34,7 @@
   ],
   [
    "club",
-   "학생회관|체육관|강당|문화관|스포츠|gym"
+   "학생회관|체육관|강당|문화관|스포츠|두레관|gym"
   ],
   [
    "admin",
@@ -43,7 +42,7 @@
   ],
   [
    "lab",
-   "연구|실험|센터|온실|institute|lab"
+   "연구|실험|센터|온실|테크노관|디지털관|글로벌관|에디슨관|산학|창업|풍동|institute|lab"
   ]
  ],
  "overrides": {}
