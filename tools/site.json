@@ -1,0 +1,55 @@
+{
+ "school": "국립금오공과대학교",
+ "school_en": "Kumoh National Institute of Technology",
+ "name": "국립금오공과대학교 구미캠퍼스",
+ "name_en": "Kumoh National Institute of Technology, Gumi campus",
+ "origin": [
+  128.3916,
+  36.1452
+ ],
+ "bbox": [
+  128.381,
+  36.137,
+  128.402,
+  36.1535
+ ],
+ "tiles": [
+  3,
+  3
+ ],
+ "campus_relation": null,
+ "campus_way": 234847049,
+ "kinds": [
+  [
+   "dorm",
+   "생활관|기숙사|푸름관|오름관|학사|BTL|dormitory"
+  ],
+  [
+   "food",
+   "식당|카페|cafeteria|restaurant|cafe|복지관"
+  ],
+  [
+   "library",
+   "도서관|library"
+  ],
+  [
+   "club",
+   "학생회관|체육관|강당|문화관|스포츠|두레관|gym"
+  ],
+  [
+   "admin",
+   "본부|본관|행정|admin"
+  ],
+  [
+   "lab",
+   "연구|실험|센터|온실|테크노관|디지털관|글로벌관|에디슨관|산학|창업|풍동|institute|lab"
+  ]
+ ],
+ "overrides": {},
+ "overrides_osm": {
+  "472086566": {
+   "n": "본관",
+   "en": "Main Building"
+  }
+ }
+}

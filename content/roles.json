@@ -1,0 +1,264 @@
+{
+ "note": "금오공대 구미캠퍼스 명소와 역할. 명소 좌표는 campus.json 면 이름(area)이나 건물 이름(near)으로 찾는다. 실존 인물 이름 금지.",
+ "spots": [
+  {
+   "id": "gate",
+   "n": "정문",
+   "r": 24,
+   "d": "대학로에서 캠퍼스로 들어서는 문. 바로 옆이 금오지다.",
+   "en": {
+    "n": "Main Gate",
+    "d": "The gate off Daehak-ro. Geumoji Pond is right beside it."
+   },
+   "c": [
+    335,
+    418
+   ],
+   "near": "금오공과대학교 정문"
+  },
+  {
+   "id": "pond",
+   "n": "금오지",
+   "r": 30,
+   "d": "정문 옆 연못. 등교길에 물빛을 한 번 보고 언덕을 오른다.",
+   "en": {
+    "n": "Geumoji Pond",
+    "d": "The pond by the main gate. You glance at the water before climbing the hill to class."
+   },
+   "c": [
+    354,
+    340
+   ],
+   "area": "금오지"
+  },
+  {
+   "id": "field",
+   "n": "대운동장",
+   "r": 40,
+   "d": "서쪽 끝 운동장. 트랙 너머로 낙동강 쪽 하늘이 트인다.",
+   "en": {
+    "n": "Main Field",
+    "d": "The sports field at the west end. The sky opens toward the Nakdong River past the track."
+   },
+   "c": [
+    -332,
+    -85
+   ],
+   "area": "금오공대 대운동장"
+  },
+  {
+   "id": "park",
+   "n": "분수대 광장",
+   "r": 30,
+   "d": "강의동 사이 광장. 수업 사이 쉬는 시간이면 사람이 모인다.",
+   "en": {
+    "n": "Fountain Plaza",
+    "d": "The plaza between the lecture halls. People gather here between classes."
+   },
+   "c": [
+    167,
+    -120
+   ],
+   "area": "분수대 광장"
+  },
+  {
+   "id": "wind",
+   "n": "풍동실험장",
+   "r": 22,
+   "d": "바람을 만들어 날개와 차체를 시험하는 곳. 공대 캠퍼스다운 명소.",
+   "en": {
+    "n": "Wind Tunnel Lab",
+    "d": "Where engineered wind tests wings and car bodies. A landmark only an engineering school would have."
+   },
+   "c": [
+    301,
+    8
+   ],
+   "near": "풍동실험장"
+  }
+ ],
+ "roles": [
+  {
+   "id": "fresh",
+   "icon": "🎒",
+   "n": "새내기",
+   "d": "입학 첫 주. 언덕 위 금오공대 캠퍼스를 익힌다.",
+   "color": "#1a5fb4",
+   "xp": 150,
+   "en": {
+    "n": "Freshman",
+    "d": "Your first week. Learn the hillside Kumoh campus."
+   },
+   "steps": [
+    {
+     "spot": "gate",
+     "t": "정문에서 출발하기",
+     "say": "입학 첫 주. 금오지를 끼고 언덕길을 오른다. 생각보다 오르막이다.",
+     "en": {
+      "t": "Start at the Main Gate",
+      "say": "First week of school. You climb the hill past Geumoji Pond. It is steeper than it looked."
+     }
+    },
+    {
+     "b": "학생회관",
+     "t": "학생회관에서 학생증 사진 확인(E)",
+     "say": "창구 앞 줄이 길다. 직원분이 하나하나 웃으며 사진을 확인해 준다.",
+     "en": {
+      "t": "Check your student ID photo at the Student Union (E)",
+      "say": "The line is long. The staff check each photo with a smile."
+     }
+    },
+    {
+     "b": "금오공과대학교 디지털관",
+     "t": "디지털관에서 첫 수업 찾기(E)",
+     "say": "강의실 번호를 세 번 확인했다. 맞게 왔다.",
+     "en": {
+      "t": "Find your first class in Digital Hall (E)",
+      "say": "You checked the room number three times. Right place."
+     }
+    },
+    {
+     "spot": "park",
+     "t": "분수대 광장에서 동기 만나기",
+     "say": "처음 보는 얼굴인데 같은 수업을 듣는다. 이름을 주고받는다.",
+     "en": {
+      "t": "Meet classmates at the Fountain Plaza",
+      "say": "New faces, same classes. You trade names."
+     }
+    }
+   ]
+  },
+  {
+   "id": "grad",
+   "icon": "🔬",
+   "n": "대학원생",
+   "d": "논문 마감 주간. 연구실과 실험실 사이를 오간다.",
+   "color": "#5b3f8c",
+   "xp": 160,
+   "en": {
+    "n": "Grad Student",
+    "d": "Thesis deadline week. Back and forth between lab and test bench."
+   },
+   "steps": [
+    {
+     "spot": "gate",
+     "t": "정문에서 출근하기",
+     "say": "밤새 돌린 시뮬레이션이 끝났다는 알림이 왔다. 발걸음이 빨라진다.",
+     "en": {
+      "t": "Commute in through the main gate",
+      "say": "A notification says the overnight simulation finished. You walk faster."
+     }
+    },
+    {
+     "b": "금오공과대학교 테크노관",
+     "t": "테크노관 연구실에서 결과 확인(E)",
+     "say": "그래프가 예상과 반대로 휘었다. 그래도 반대인 이유는 알 것 같다.",
+     "en": {
+      "t": "Check results in the Techno Hall lab (E)",
+      "say": "The curve bends the opposite way. At least you think you know why."
+     }
+    },
+    {
+     "spot": "wind",
+     "t": "풍동실험장에서 측정 다시 하기",
+     "say": "바람이 일정해질 때까지 기다리는 시간도 실험의 일부다.",
+     "en": {
+      "t": "Rerun the measurement at the wind tunnel",
+      "say": "Waiting for the wind to steady is part of the experiment too."
+     }
+    },
+    {
+     "b": "금오공과대학교 도서관",
+     "t": "도서관에서 참고문헌 정리(E)",
+     "say": "인용 하나가 빠졌다. 찾았다. 마감 세 시간 전.",
+     "en": {
+      "t": "Sort references at the Library (E)",
+      "say": "One citation was missing. Found it. Three hours to the deadline."
+     }
+    }
+   ]
+  },
+  {
+   "id": "staff",
+   "icon": "🗂️",
+   "n": "교직원",
+   "d": "산학 박람회 날. 보이지 않는 곳에서 학교가 굴러가게 만든다.",
+   "color": "#2f6f4f",
+   "xp": 150,
+   "en": {
+    "n": "University Staff",
+    "d": "Industry fair day. You keep the school running from behind the scenes."
+   },
+   "steps": [
+    {
+     "b": "산학협력관",
+     "t": "산학협력관에서 부스 배치 회의(E)",
+     "say": "기업 부스 서른 곳, 전기 배선, 비 올 때 동선까지. 회의록이 세 장째다.",
+     "en": {
+      "t": "Booth layout meeting at the Industry Cooperation Building (E)",
+      "say": "Thirty company booths, power lines, even a rain plan. The minutes are on page three."
+     }
+    },
+    {
+     "spot": "gate",
+     "t": "정문 안내판 확인",
+     "say": "산업단지에서 오는 손님이 헤매지 않게 화살표 하나를 고쳐 단다.",
+     "en": {
+      "t": "Check the signs at the Main Gate",
+      "say": "You fix one arrow so guests from the industrial complex won't get lost."
+     }
+    },
+    {
+     "spot": "park",
+     "t": "분수대 광장 행사장 점검",
+     "say": "마이크 테스트, 하나 둘. 박람회는 별일 없이 끝났다. 별일 없게 만드는 게 가장 큰 일이었다.",
+     "en": {
+      "t": "Check the venue at the Fountain Plaza",
+      "say": "Mic check, one, two. The fair ended without a hitch. Making it hitch-free was the real job."
+     }
+    }
+   ]
+  },
+  {
+   "id": "walker",
+   "icon": "🚶",
+   "n": "저녁 산책객",
+   "d": "동네 주민. 저녁마다 캠퍼스를 한 바퀴 돈다.",
+   "color": "#b35c00",
+   "xp": 120,
+   "en": {
+    "n": "Evening Walker",
+    "d": "A neighbor who walks a lap of campus every evening."
+   },
+   "steps": [
+    {
+     "spot": "gate",
+     "t": "정문으로 들어서기",
+     "say": "퇴근길에 운동화를 갈아 신고 캠퍼스로 들어선다.",
+     "en": {
+      "t": "Walk in through the Main Gate",
+      "say": "After work you switch to sneakers and head onto campus."
+     }
+    },
+    {
+     "spot": "pond",
+     "t": "금오지 한 바퀴",
+     "say": "물가에 비친 가로등 불빛이 흔들린다.",
+     "en": {
+      "t": "A lap around Geumoji Pond",
+      "say": "Streetlights shimmer on the water."
+     }
+    },
+    {
+     "spot": "field",
+     "t": "대운동장에서 마무리 걷기",
+     "say": "트랙 위로 해가 진다. 오늘도 만 보를 넘겼다.",
+     "en": {
+      "t": "Finish with a walk at the Main Field",
+      "say": "The sun sets over the track. Ten thousand steps again today."
+     }
+    }
+   ]
+  }
+ ]
+}
