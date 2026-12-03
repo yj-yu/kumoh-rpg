@@ -1,0 +1,94 @@
+{
+ "note": "학교마다 다른 걷는 사람 대사. talk은 아무 데서나, near는 rx에 맞는 건물이 120m 안에 있을 때. 공개 자료 바탕, 실존 인물 이름 금지.",
+ "talk": [
+  {
+   "t": "학교 이름 금오가 금빛 까마귀래요. 금오산이랑 한자가 같아요.",
+   "en": "Kumoh means golden crow. Same characters as Geumosan."
+  },
+  {
+   "t": "학교 색이 금오청색이래요. 요즘은 파란 것만 보면 다 그 색 같아요.",
+   "en": "The school color is Kumoh Blue. These days everything blue looks like it."
+  },
+  {
+   "t": "서쪽으로 낙동강이 흘러요. 강 보러 가는 길은 머리 식히기 좋아요.",
+   "en": "The Nakdonggang flows to the west. The walk to the river clears my head."
+  },
+  {
+   "t": "5월 금오대동제 땐 동네 분들이랑 마라톤도 같이 뛰어요.",
+   "en": "During the Kumoh Daedongje in May, we even run a marathon with locals."
+  },
+  {
+   "t": "10월 금오공학제엔 로봇 대회가 열려요. 초중고 학생들도 구경 와요.",
+   "en": "At the Kumoh Engineering Festival in October there's a robot contest. Local kids come to watch."
+  },
+  {
+   "t": "공대라 과제가 다 계산이에요. 계산기 배터리가 제 체력이에요.",
+   "en": "It's an engineering school, so every assignment is math. My calculator battery is my stamina."
+  },
+  {
+   "t": "옛날엔 신평동에 있었대요. 지금 캠퍼스가 아홉 배쯤 넓대요.",
+   "en": "It used to be in Sinpyeong-dong. This campus is about nine times bigger."
+  },
+  {
+   "t": "구미 산업단지가 가까워서 현장 실습 얘기가 자주 나와요.",
+   "en": "The Gumi industrial complex is close, so internships come up a lot."
+  },
+  {
+   "t": "금오지 둘레를 한 바퀴 걸으면 막힌 코드도 좀 풀리는 것 같아요.",
+   "en": "A lap around Geumoji Pond seems to unstick my code a little."
+  },
+  {
+   "t": "1980년 첫 입학식 땐 기계과랑 전자과에 160명씩 들어왔대요.",
+   "en": "At the first entrance ceremony in 1980, 160 students each joined mechanical and electronic engineering."
+  },
+  {
+   "t": "시험 기간엔 불 꺼진 건물을 찾는 게 더 어려워요.",
+   "en": "During exams it's harder to find a building with the lights off."
+  },
+  {
+   "t": "상징 마크가 ㄱ이랑 ㅇ을 합친 거래요. 알고 나니까 보이네요.",
+   "en": "The emblem combines the letters ㄱ and ㅇ. Once you know, you can't unsee it."
+  },
+  {
+   "t": "분수대 광장에서 만나자고 하면 길 잃을 일이 없어요.",
+   "en": "Say 'meet at the fountain plaza' and nobody gets lost."
+  }
+ ],
+ "near": [
+  {
+   "rx": "도서관",
+   "t": "도서관은 시험 기간에 거의 공대 제2 연구실이 돼요.",
+   "en": "At exam time the library turns into a second lab."
+  },
+  {
+   "rx": "학생회관",
+   "t": "학생회관에서 밥 먹으면서 회로 얘기하는 테이블이 꼭 하나 있어요.",
+   "en": "At the Student Union there's always one table talking circuits over lunch."
+  },
+  {
+   "rx": "^본관$",
+   "t": "본관 앞에선 서류 든 사람들이 다 바빠 보여요.",
+   "en": "Everyone holding papers by the Main Building looks busy."
+  },
+  {
+   "rx": "푸름관|오름관",
+   "t": "시험 기간엔 기숙사 불이 새벽까지 안 꺼져요. 다들 과제 중이에요.",
+   "en": "During exams the dorm lights stay on until dawn. Everyone's on assignments."
+  },
+  {
+   "rx": "체육관",
+   "t": "체육관에서 몸 풀고 나면 과제도 좀 덜 무서워요.",
+   "en": "After loosening up in the gym, assignments feel less scary."
+  },
+  {
+   "rx": "풍동실험장",
+   "t": "풍동실험장은 이름부터 멋있어요. 바람을 연구하는 곳이래요.",
+   "en": "The wind tunnel lab sounds cool just by name. They study wind there."
+  },
+  {
+   "rx": "디지털관|테크노관|글로벌관",
+   "t": "강의동 복도엔 늘 누군가 노트북 펴고 디버깅하고 있어요.",
+   "en": "Someone in the hallway is always debugging on a laptop."
+  }
+ ]
+}
