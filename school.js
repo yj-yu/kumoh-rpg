@@ -146,6 +146,16 @@ window.SCHOOL = {
    "rx": "산학협력관|에디슨관|벤처창업관",
    "goal": 3,
    "xp": 100
+  },
+  {
+   "id": "qengr",
+   "t": [
+    "공학 계열 건물 3곳",
+    "3 engineering buildings"
+   ],
+   "rx": "공학|공대|IT|정보|전자|기계|컴퓨터",
+   "goal": 3,
+   "xp": 75
   }
  ],
  "testBuilding": "학생회관",
