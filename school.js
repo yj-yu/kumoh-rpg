@@ -186,3 +186,15 @@ window.SCHOOL.landmarks = [
  {"id": "fountain", "kind": "fountain", "at": [162.2, -121.9], "name": ["분수대 광장", "Fountain Plaza"], "about": ["학생들이 쉬어 가는 분수대 광장.", "The fountain plaza where students take a break."], "r": 5},
  {"id": "mascot", "kind": "animal", "at": [250, 330]}
 ];
+
+/* 교내 셔틀(공용 school-routes.js): loop는 campus-traffic.js 의 고리 이름, stops는 [id, 한국어, English, 건물 이름, 건물이 없을 때 [x, z], 길에서 물러설 거리] */
+window.SCHOOL.shuttle = Object.assign({ loop: "east", stops: [
+    ["terminal", "버스 종점", "Bus Terminal", null, [205, 195], 3.5],
+    ["digital", "디지털관", "Digital Hall", "금오공과대학교 디지털관", null, 3.5],
+    ["lib", "도서관", "Library", "금오공과대학교 도서관", null, 3.5],
+    ["union", "학생회관", "Student Union", "학생회관", null, 3.5],
+    ["techno", "테크노관", "Techno Hall", "금오공과대학교 테크노관", null, 3.5],
+    ["lab", "공동실험실습관", "Shared Lab Building", "공동실험실습관", null, 3.5],
+    ["global", "글로벌관", "Global Hall", "금오공과대학교 글로벌관", null, 3.5],
+    ["dorm", "푸름관", "Pureum Hall", "푸름관 1동", null, 3.5]
+  ] }, window.SCHOOL.shuttle || {});
