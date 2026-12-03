@@ -208,3 +208,5 @@ window.SCHOOL.shuttle = Object.assign({ loop: "east", name: ["교내 순환 셔�
     ["global", "글로벌관", "Global Hall", "금오공과대학교 글로벌관", null, 3.5],
     ["dorm", "푸름관", "Pureum Hall", "푸름관 1동", null, 3.5]
   ] }, window.SCHOOL.shuttle || {});
+// 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
+window.SCHOOL.menu = [["구미 라면", "Gumi ramen", "🍜", 1.2, 90], ["돼지국밥", "Pork and rice soup", "🍲", 1.14, 190]];
