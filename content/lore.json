@@ -90,5 +90,147 @@
    "t": "강의동 복도엔 늘 누군가 노트북 펴고 디버깅하고 있어요.",
    "en": "Someone in the hallway is always debugging on a laptop."
   }
+ ],
+ "seasons": [
+  {
+   "id": "start",
+   "months": [
+    3
+   ],
+   "icon": "🎒",
+   "t": "입학과 개강",
+   "en": "Entrance and semester start",
+   "hint": "학생회관에서 새내기 안내 받기",
+   "hintEn": "Get freshman info at the Student Union",
+   "rx": "학생회관",
+   "xp": 50,
+   "say": "첫 입학식이 1980년 3월이었대요. 그때는 학과가 둘뿐이었대요.",
+   "sayEn": "The first entrance ceremony was in March 1980, with just two departments."
+  },
+  {
+   "id": "mid",
+   "months": [
+    4,
+    10
+   ],
+   "icon": "📝",
+   "t": "중간고사",
+   "en": "Midterms",
+   "hint": "도서관에서 회로 문제 붙잡기",
+   "hintEn": "Wrestle with circuit problems at the library",
+   "kind": "library",
+   "xp": 60,
+   "say": "중간고사 기간엔 공학 계산기 배터리가 품절이에요.",
+   "sayEn": "During midterms, calculator batteries are sold out."
+  },
+  {
+   "id": "daedong",
+   "months": [
+    5
+   ],
+   "icon": "🎉",
+   "t": "개교기념일과 금오대동제",
+   "en": "Founding Day and Kumoh Daedong Festival",
+   "hint": "야외음악당 무대 구경 가기",
+   "hintEn": "Go see the stage at the open-air music hall",
+   "rx": "야외음악당",
+   "xp": 80,
+   "say": "5월 22일 개교기념일 무렵이라 대동제 마라톤에 동네 분들도 같이 뛰어요.",
+   "sayEn": "It's around Founding Day on May 22, so neighbors join the festival marathon too."
+  },
+  {
+   "id": "final",
+   "months": [
+    6,
+    12
+   ],
+   "icon": "📚",
+   "t": "기말고사",
+   "en": "Finals",
+   "hint": "디지털관 빈 강의실에서 마지막 정리",
+   "hintEn": "Final review in an empty room in the Digital Building",
+   "rx": "디지털관",
+   "xp": 60,
+   "say": "기말 기간엔 기숙사 불보다 모니터 불빛이 더 밝아요.",
+   "sayEn": "During finals the monitors glow brighter than the dorm lights."
+  },
+  {
+   "id": "summer",
+   "months": [
+    7,
+    8
+   ],
+   "icon": "☀️",
+   "t": "여름방학",
+   "en": "Summer break",
+   "hint": "공동실험실습관에서 방학 프로젝트 구경",
+   "hintEn": "See summer projects at the Joint Lab Building",
+   "rx": "공동실험실습관",
+   "xp": 50,
+   "say": "방학인데 실험실은 학기 중이랑 똑같이 돌아가요.",
+   "sayEn": "It's break, but the labs run exactly like the semester."
+  },
+  {
+   "id": "sem2",
+   "months": [
+    9
+   ],
+   "icon": "🗓️",
+   "t": "2학기 개강",
+   "en": "Fall semester begins",
+   "hint": "본관에 들러 학적 서류 챙기기",
+   "hintEn": "Pick up your records at the Main Building",
+   "rx": "^본관$",
+   "xp": 50,
+   "say": "2학기 첫 주는 다들 방학 때 만든 작품 자랑하느라 바빠요.",
+   "sayEn": "First week of fall, everyone's busy showing off what they built over break."
+  },
+  {
+   "id": "engfest",
+   "months": [
+    10
+   ],
+   "icon": "🤖",
+   "t": "금오공학제",
+   "en": "Kumoh Engineering Festival",
+   "hint": "에디슨관 들러 공학제 분위기 느껴 보기",
+   "hintEn": "Soak up the festival mood at Edison Hall",
+   "rx": "에디슨관",
+   "xp": 70,
+   "say": "공학제 날엔 초등학생들이 로봇 보러 와서 저보다 질문을 잘해요.",
+   "sayEn": "On engineering festival day, grade schoolers come for the robots and ask better questions than I do."
+  },
+  {
+   "id": "autumn",
+   "months": [
+    11
+   ],
+   "icon": "🍁",
+   "t": "금오산 단풍",
+   "en": "Geumosan foliage",
+   "hint": "체육관 나와서 금오산 쪽 하늘 보기",
+   "hintEn": "Step out of the gym and look toward Geumosan",
+   "rx": "체육관",
+   "xp": 60,
+   "say": "학교 이름이랑 같은 한자를 쓰는 금오산이 요즘 제일 붉어요.",
+   "sayEn": "Geumosan, written with the same characters as the school's name, is at its reddest now."
+  },
+  {
+   "id": "winter",
+   "months": [
+    12,
+    1,
+    2
+   ],
+   "icon": "❄️",
+   "t": "겨울방학과 졸업",
+   "en": "Winter break and graduation",
+   "hint": "기숙사 들러 짐 싸는 친구 배웅하기",
+   "hintEn": "See off a friend packing up at the dorm",
+   "kind": "dorm",
+   "xp": 50,
+   "say": "겨울 낙동강 바람은 기숙사 창문 틈을 귀신같이 찾아내요.",
+   "sayEn": "The winter wind off the Nakdong finds every gap in the dorm windows."
+  }
  ]
 }
