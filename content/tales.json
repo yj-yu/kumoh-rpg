@@ -1,0 +1,399 @@
+{
+ "note": "학교 이야기 길과 명물 찾기(campus-tales.js). 공개 자료로 확인한 내용만, 실존 인물 이름 금지. 출처 docs/CONTENT.md 「이야기 길」.",
+ "trails": [
+  {
+   "id": "moving",
+   "icon": "🚚",
+   "n": "신평동에서 양호동으로",
+   "intro": "학교는 1980년 구미 신평동에서 문을 열었고, 2005년 초 지금의 양호동 언덕으로 이사를 마쳤다. 새 캠퍼스는 옛 캠퍼스보다 아홉 배쯤 넓다. 이사 뒤로 하나씩 늘어난 건물을 따라 걸어 보자.",
+   "xp": 80,
+   "steps": [
+    {
+     "at": {
+      "near": "^금오공과대학교 정문$",
+      "spot": "gate"
+     },
+     "n": "정문",
+     "t": "1998년 12월에 첫 삽을 뜬 공사가 6년쯤 이어졌고, 2005년 새 학기부터 학생들이 이 문으로 들어왔다. 첫 등굣길엔 다들 길을 한 번씩 잃었을 것이다.",
+     "en": {
+      "n": "Main Gate",
+      "t": "Construction broke ground in December 1998 and ran about six years. From the spring 2005 term, students came in through this gate. On that first morning, everyone probably got lost at least once."
+     }
+    },
+    {
+     "at": {
+      "near": "도서관$"
+     },
+     "n": "도서관",
+     "t": "이사 첫 단계에 공학관들, 학생회관과 함께 지은 건물이다. 책보다 먼저 자리를 잡은 게 시험 기간의 공학 계산기들이라는 말도 있다.",
+     "en": {
+      "n": "Library",
+      "t": "Built in the first phase of the move, together with the engineering halls and the Student Union. Some say the first things to settle in weren't books but exam season calculators."
+     }
+    },
+    {
+     "at": {
+      "near": "^본관$"
+     },
+     "n": "본관",
+     "t": "본관과 강당은 2011년 1월에 문을 열었다. 학교가 이사를 온 지 여섯 해 만에 살림의 중심이 제자리를 찾은 셈이다.",
+     "en": {
+      "n": "Main Building",
+      "t": "The Main Building and its auditorium opened in January 2011. Six years after the move, the school's household finally had its center."
+     }
+    },
+    {
+     "at": {
+      "near": "^산학협력관$"
+     },
+     "n": "산학협력관",
+     "t": "2018년에 문을 연 건물. 구미 국가산업단지가 가까운 학교답게 기업과 함께하는 연구가 여기서 자란다.",
+     "en": {
+      "n": "Industry Academic Cooperation Building",
+      "t": "Opened in 2018. With the Gumi National Industrial Complex next door, research done hand in hand with companies grows here."
+     }
+    },
+    {
+     "at": {
+      "near": "^국제교육관$"
+     },
+     "n": "국제교육관",
+     "t": "2020년 2월에 문을 연 막내 건물 가운데 하나. 신평동 시절 두 학과로 시작한 학교가 이제 세계에서 온 학생을 맞는다.",
+     "en": {
+      "n": "International Education Building",
+      "t": "One of the youngest buildings, opened in February 2020. A school that began with two departments in Sinpyeong now welcomes students from around the world."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "양호동 캠퍼스는 옛 신평동 캠퍼스의 몇 배쯤 넓을까요?",
+    "o": [
+     "두 배",
+     "아홉 배",
+     "스무 배"
+    ],
+    "a": 1,
+    "en": {
+     "q": "About how many times larger is the Yangho campus than the old Sinpyeong campus?",
+     "o": [
+      "Twice",
+      "Nine times",
+      "Twenty times"
+     ]
+    }
+   },
+   "en": {
+    "n": "From Sinpyeong to Yangho",
+    "intro": "The school opened in Sinpyeong, Gumi, in 1980 and finished moving to the Yangho hillside in early 2005. The new campus is about nine times bigger. Follow the buildings that went up one by one after the move."
+   }
+  },
+  {
+   "id": "festival",
+   "icon": "🎪",
+   "n": "대동제부터 엔지니어링 페어까지",
+   "intro": "5월 개교기념일 무렵엔 금오대동제가, 10월엔 금오공학제가 열린다. 늦가을엔 한 해 동안 만든 작품을 펼쳐 놓는 엔지니어링 페어가 있다. 1년 행사 달력을 걸어서 넘겨 보자.",
+   "xp": 75,
+   "steps": [
+    {
+     "at": {
+      "near": "^학생회관$"
+     },
+     "n": "학생회관",
+     "t": "행사 준비는 늘 여기서 시작된다. 부스 배치도를 들고 뛰어다니는 사람이 보이면 축제가 가깝다는 뜻이다.",
+     "en": {
+      "n": "Student Union",
+      "t": "Event prep always starts here. When you see someone running around with a booth map, the festival is close."
+     }
+    },
+    {
+     "at": {
+      "near": "야외음악당"
+     },
+     "n": "야외음악당",
+     "t": "5월 22일 개교기념일 무렵 금오대동제의 무대가 서는 곳. 해가 지면 계단 객석이 노래 소리로 꽉 찬다.",
+     "en": {
+      "n": "Open Air Music Hall",
+      "t": "Around Founding Day on May 22, the Geumo festival stage goes up here. After sunset the stepped seats fill with singing."
+     }
+    },
+    {
+     "at": {
+      "area": "^금오공대 대운동장$",
+      "spot": "field"
+     },
+     "n": "대운동장",
+     "t": "대동제 때는 지역 주민과 함께 뛰는 마라톤도 열린다. 과제에 쫓기던 다리로 동네 분들과 나란히 달려 보는 날이다.",
+     "en": {
+      "n": "Main Field",
+      "t": "During the festival there's even a marathon run with local residents. A day to run side by side with neighbors on legs usually busy chasing deadlines."
+     }
+    },
+    {
+     "at": {
+      "near": "^금오공과대학교 테크노관$"
+     },
+     "n": "테크노관",
+     "t": "10월 금오공학제에는 전국 로봇 대회가 열리고 동네 초중고 학생도 구경을 온다. 로봇이 넘어져도 박수가 제일 큰 날이다.",
+     "en": {
+      "n": "Techno Hall",
+      "t": "At the October Geumo Engineering Festival there's a national robot contest, and local schoolkids come to watch. Even when a robot falls over, it gets the loudest applause."
+     }
+    },
+    {
+     "at": {
+      "near": "^금오공대 체육관$"
+     },
+     "n": "체육관",
+     "t": "2009년부터 해마다 열리는 엔지니어링 페어가 이 체육관을 채운다. 2026년 11월엔 한 해 동안 만든 설계 작품 111점이 드론과 회로를 앞세우고 나왔다.",
+     "en": {
+      "n": "Gymnasium",
+      "t": "Since 2009, the yearly Engineering Fair fills this gym. In November 2026, 111 design projects from the past year came out, drones and circuits leading the way."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "금오공학제 때 열리는 전국 대회는 무엇일까요?",
+    "o": [
+     "로봇 대회",
+     "바둑 대회",
+     "요리 대회"
+    ],
+    "a": 0,
+    "en": {
+     "q": "What national contest is held during the Geumo Engineering Festival?",
+     "o": [
+      "A robot contest",
+      "A baduk contest",
+      "A cooking contest"
+     ]
+    }
+   },
+   "en": {
+    "n": "From Spring Festival to Engineering Fair",
+    "intro": "Around Founding Day in May comes the Geumo Daedongje festival, in October the Geumo Engineering Festival, and in late autumn the Engineering Fair showing off a year of student builds. Flip through the year's calendar on foot."
+   }
+  },
+  {
+   "id": "goldcrow",
+   "icon": "✨",
+   "n": "금빛 까마귀 산책",
+   "intro": "학교 이름 금오는 한자로 金烏, 금빛 까마귀다. 구미의 금오산과 같은 글자를 쓴다. 바람과 물이 있는 곳을 따라 머리를 식히며 걸어 보자.",
+   "xp": 70,
+   "steps": [
+    {
+     "at": {
+      "area": "^금오지$",
+      "spot": "pond"
+     },
+     "n": "금오지",
+     "t": "정문 바로 옆 연못. 등굣길에 물빛을 한 번 보고 언덕을 오르는 게 하루의 시작이다. 학교 이름을 한 글자도 안 바꾸고 붙인 연못이다.",
+     "en": {
+      "n": "Geumoji Pond",
+      "t": "The pond right by the main gate. A glance at the water before climbing the hill is how the day begins. It carries the school's name without changing a letter."
+     }
+    },
+    {
+     "at": {
+      "area": "^분수대 광장$",
+      "spot": "park"
+     },
+     "n": "분수대 광장",
+     "t": "강의동 사이 광장. 여기서 보자고 하면 길 잃을 일이 없어서 약속 장소 1순위다.",
+     "en": {
+      "n": "Fountain Plaza",
+      "t": "The plaza between lecture halls. Say meet me here and nobody gets lost, so it's everyone's go-to meeting spot."
+     }
+    },
+    {
+     "at": {
+      "near": "^풍동실험장$",
+      "spot": "wind"
+     },
+     "n": "풍동실험장",
+     "t": "바람을 일부러 만들어 날개와 차체를 시험하는 곳. 다른 학교 산책길엔 꽃이 있다면 여기엔 바람 시험장이 있다.",
+     "en": {
+      "n": "Wind Tunnel Lab",
+      "t": "A place that makes wind on purpose to test wings and car bodies. Other campuses have flower beds on their walking paths. This one has a wind tunnel."
+     }
+    },
+    {
+     "at": {
+      "near": "^본관$"
+     },
+     "n": "상징 마크",
+     "t": "본관 앞 깃발의 학교 마크는 금오의 ㄱ과 ㅇ을 합친 모양이다. 네모는 물질의 가치, 동그라미는 정신의 가치를 뜻한다고 한다.",
+     "en": {
+      "n": "School emblem",
+      "t": "The emblem on the flags by the Main Building merges the Korean letters for G and O from Geumo. The square stands for material value, the circle for the value of the mind."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "학교 이름 금오(金烏)는 무슨 뜻일까요?",
+    "o": [
+     "금빛 거북",
+     "금빛 까마귀",
+     "금으로 된 산"
+    ],
+    "a": 1,
+    "en": {
+     "q": "What does the school name Geumo (金烏) mean?",
+     "o": [
+      "Golden turtle",
+      "Golden crow",
+      "Mountain of gold"
+     ]
+    }
+   },
+   "en": {
+    "n": "Golden Crow Walk",
+    "intro": "Geumo, the school's name, is written 金烏 in Chinese characters: golden crow, the same as Geumosan mountain in Gumi. Clear your head along the places with wind and water."
+   }
+  }
+ ],
+ "finds": [
+  {
+   "id": "feather",
+   "icon": "🪶",
+   "n": "금빛 까마귀 깃털",
+   "d": "학교 이름 금오, 금빛 까마귀가 떨어뜨리고 간 깃털 하나.",
+   "at": {
+    "area": "^금오지$"
+   },
+   "en": {
+    "n": "Golden crow feather",
+    "d": "A feather dropped by the golden crow the school is named after."
+   }
+  },
+  {
+   "id": "bluepaint",
+   "icon": "🎨",
+   "n": "금오청색 물감",
+   "d": "학교 색 금오청색. 첨단 기술과 믿음, 젊음을 담았다고 한다.",
+   "at": {
+    "near": "^본관$"
+   },
+   "en": {
+    "n": "Geumo Blue paint",
+    "d": "The school color, Geumo Blue, said to carry high tech, trust and youth."
+   }
+  },
+  {
+   "id": "badge",
+   "icon": "🔷",
+   "n": "ㄱㅇ 배지",
+   "d": "ㄱ과 ㅇ을 합친 학교 마크 배지. 네모와 동그라미가 하나로 붙어 있다.",
+   "at": {
+    "area": "^분수대 광장$"
+   },
+   "en": {
+    "n": "G-O badge",
+    "d": "A badge of the school mark joining G and O, a square and a circle in one."
+   }
+  },
+  {
+   "id": "calc",
+   "icon": "🧮",
+   "n": "공학 계산기",
+   "d": "시험 기간엔 배터리가 체력이다. 하나 더 챙겨 두자.",
+   "at": {
+    "near": "도서관$"
+   },
+   "en": {
+    "n": "Engineering calculator",
+    "d": "During exams its battery is your stamina. Keep a spare."
+   }
+  },
+  {
+   "id": "robotpart",
+   "icon": "🤖",
+   "n": "로봇 대회 부품",
+   "d": "금오공학제 로봇 대회에서 떨어져 나온 바퀴 하나. 주인을 찾고 있다.",
+   "at": {
+    "near": "^금오공과대학교 테크노관$"
+   },
+   "en": {
+    "n": "Robot contest part",
+    "d": "A wheel that came off at the Engineering Festival robot contest. It's looking for its owner."
+   }
+  },
+  {
+   "id": "bib",
+   "icon": "🏃",
+   "n": "대동제 마라톤 번호표",
+   "d": "주민과 같이 뛰는 대동제 마라톤 번호표. 완주 도장이 찍혀 있다.",
+   "at": {
+    "area": "^금오공대 대운동장$"
+   },
+   "en": {
+    "n": "Festival marathon bib",
+    "d": "A bib from the festival marathon run with neighbors, stamped finished."
+   }
+  },
+  {
+   "id": "pinwheel",
+   "icon": "🌀",
+   "n": "풍동 바람개비",
+   "d": "풍동실험장 앞에서 혼자 신나게 돌고 있다.",
+   "at": {
+    "near": "^풍동실험장$"
+   },
+   "en": {
+    "n": "Wind tunnel pinwheel",
+    "d": "Spinning away happily by itself outside the wind tunnel."
+   }
+  },
+  {
+   "id": "nametag",
+   "icon": "🏷️",
+   "n": "1980 입학식 명찰",
+   "d": "첫 입학식 날의 명찰. 그해 신입생은 기계과와 전자과에 160명씩이었다.",
+   "at": {
+    "near": "^금오공과대학교 정문$"
+   },
+   "en": {
+    "n": "1980 entrance name tag",
+    "d": "A name tag from the first entrance ceremony. That year, 160 students each entered mechanical and electronics."
+   }
+  },
+  {
+   "id": "drone",
+   "icon": "🛸",
+   "n": "캡스톤 드론",
+   "d": "엔지니어링 페어에 나왔던 작은 드론. 아직 프로펠러가 따뜻하다.",
+   "at": {
+    "near": "^금오공대 체육관$"
+   },
+   "en": {
+    "n": "Capstone drone",
+    "d": "A little drone from the Engineering Fair. Its propellers are still warm."
+   }
+  },
+  {
+   "id": "movebox",
+   "icon": "📦",
+   "n": "이삿짐 상자",
+   "d": "'신평동에서'라고 적힌 오래된 상자. 2005년 이사 때 하나가 덜 풀렸나 보다.",
+   "at": {
+    "near": "^벤처창업관$"
+   },
+   "en": {
+    "n": "Moving box",
+    "d": "An old box marked 'from Sinpyeong'. Looks like one never got unpacked after the 2005 move."
+   }
+  },
+  {
+   "id": "stage",
+   "icon": "🎤",
+   "n": "야외음악당 마이크",
+   "d": "대동제 무대에서 쓰던 마이크. 아직 노래 한 소절이 남아 있을 것 같다.",
+   "at": {
+    "near": "야외음악당"
+   },
+   "en": {
+    "n": "Music hall microphone",
+    "d": "A mic from the festival stage. It feels like a verse is still left in it."
+   }
+  }
+ ]
+}
