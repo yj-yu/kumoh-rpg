@@ -262,8 +262,10 @@
    },
    "en": {
     "n": "Golden crow feather",
-    "d": "A feather dropped by the golden crow the school is named after."
-   }
+    "d": "A feather dropped by the golden crow the school is named after.",
+    "h": "By the pond that shimmers on the walk to class"
+   },
+   "h": "등굣길에 물빛 반짝이는 못가"
   },
   {
    "id": "bluepaint",
@@ -275,8 +277,10 @@
    },
    "en": {
     "n": "Geumo Blue paint",
-    "d": "The school color, Geumo Blue, said to carry high tech, trust and youth."
-   }
+    "d": "The school color, Geumo Blue, said to carry high tech, trust and youth.",
+    "h": "The main building that flies the school color first"
+   },
+   "h": "학교 색을 가장 먼저 내건 본부 건물"
   },
   {
    "id": "badge",
@@ -288,8 +292,10 @@
    },
    "en": {
     "n": "G-O badge",
-    "d": "A badge of the school mark joining G and O, a square and a circle in one."
-   }
+    "d": "A badge of the school mark joining G and O, a square and a circle in one.",
+    "h": "In the middle of the plaza where water shoots up"
+   },
+   "h": "물줄기 솟는 광장 한가운데"
   },
   {
    "id": "calc",
@@ -301,8 +307,10 @@
    },
    "en": {
     "n": "Engineering calculator",
-    "d": "During exams its battery is your stamina. Keep a spare."
-   }
+    "d": "During exams its battery is your stamina. Keep a spare.",
+    "h": "The place whose lights stay on the night before exams"
+   },
+   "h": "시험 전날 불이 꺼지지 않는 곳"
   },
   {
    "id": "robotpart",
@@ -314,8 +322,10 @@
    },
    "en": {
     "n": "Robot contest part",
-    "d": "A wheel that came off at the Engineering Festival robot contest. It's looking for its owner."
-   }
+    "d": "A wheel that came off at the Engineering Festival robot contest. It's looking for its owner.",
+    "h": "Near the building named for technology"
+   },
+   "h": "기술 이름을 단 건물 근처"
   },
   {
    "id": "bib",
@@ -327,8 +337,10 @@
    },
    "en": {
     "n": "Festival marathon bib",
-    "d": "A bib from the festival marathon run with neighbors, stamped finished."
-   }
+    "d": "A bib from the festival marathon run with neighbors, stamped finished.",
+    "h": "On the track where students run with neighbors"
+   },
+   "h": "주민과 함께 뛰는 트랙 위"
   },
   {
    "id": "pinwheel",
@@ -340,8 +352,10 @@
    },
    "en": {
     "n": "Wind tunnel pinwheel",
-    "d": "Spinning away happily by itself outside the wind tunnel."
-   }
+    "d": "Spinning away happily by itself outside the wind tunnel.",
+    "h": "In front of the lab that makes its own wind"
+   },
+   "h": "인공 바람을 일으키는 실험장 앞"
   },
   {
    "id": "nametag",
@@ -353,8 +367,10 @@
    },
    "en": {
     "n": "1980 entrance name tag",
-    "d": "A name tag from the first entrance ceremony. That year, 160 students each entered mechanical and electronics."
-   }
+    "d": "A name tag from the first entrance ceremony. That year, 160 students each entered mechanical and electronics.",
+    "h": "The gate students first came through to the new campus"
+   },
+   "h": "새 캠퍼스로 처음 들어선 문"
   },
   {
    "id": "drone",
@@ -366,8 +382,10 @@
    },
    "en": {
     "n": "Capstone drone",
-    "d": "A little drone from the Engineering Fair. Its propellers are still warm."
-   }
+    "d": "A little drone from the Engineering Fair. Its propellers are still warm.",
+    "h": "The big indoor arena where design projects go on show"
+   },
+   "h": "작품 전시가 열리는 큰 실내 경기장"
   },
   {
    "id": "movebox",
@@ -379,8 +397,10 @@
    },
    "en": {
     "n": "Moving box",
-    "d": "An old box marked 'from Sinpyeong'. Looks like one never got unpacked after the 2005 move."
-   }
+    "d": "An old box marked 'from Sinpyeong'. Looks like one never got unpacked after the 2005 move.",
+    "h": "Beside the building for would-be founders"
+   },
+   "h": "창업 꿈꾸는 사람들의 건물 곁"
   },
   {
    "id": "stage",
@@ -392,8 +412,10 @@
    },
    "en": {
     "n": "Music hall microphone",
-    "d": "A mic from the festival stage. It feels like a verse is still left in it."
-   }
+    "d": "A mic from the festival stage. It feels like a verse is still left in it.",
+    "h": "The concert stage whose roof is the sky"
+   },
+   "h": "하늘이 지붕인 공연장"
   }
  ],
  "folks": [
@@ -420,8 +442,16 @@
      "My day starts with one look at Geumoji before I climb the hill.",
      "The school name Geumo means golden crow. Same characters as Geumosan in Gumi.",
      "I saw something like a golden feather earlier. Not sure it's really a crow's."
+    ],
+    "after": [
+     "Saw the emblem too? Something about the square joined to the circle settles my mind.",
+     "Come in autumn. When the trees around Geumoji turn, you forget you're even climbing a hill."
     ]
-   }
+   },
+   "after": [
+    "상징 마크까지 봤어요? 네모랑 동그라미가 붙은 걸 보면 이상하게 마음이 정리돼요.",
+    "가을에 와 보세요. 금오지 둘레가 물들면 언덕 오르는 것도 잊어버려요."
+   ]
   },
   {
    "id": "robotteam",
@@ -447,8 +477,16 @@
      "Even when a robot falls, that's when the applause is loudest. So falling feels less scary.",
      "But one of our robot's wheels went missing. Tell me if you see it.",
      "If you're curious about the event calendar, start a loop from the Student Center."
+    ],
+    "after": [
+     "You went all the way to the gym? On festival days it's packed with robot and drone noise.",
+     "Come back in October. Whether our robot falls or not, you clap the loudest."
     ]
-   }
+   },
+   "after": [
+    "체육관까지 다 돌았어? 축제 날엔 거기가 로봇이랑 드론 소리로 꽉 차.",
+    "10월에 다시 와. 우리 로봇이 넘어지든 말든 박수는 네가 제일 크게 쳐 줘."
+   ]
   },
   {
    "id": "droneteam",
@@ -499,8 +537,16 @@
      "Students first came through this gate in spring 2005. Everyone must have gotten lost once on day one.",
      "At the first entrance ceremony in 1980, mechanical and electronic engineering took 160 each. Someone says a name tag from then is lying around here.",
      "Walk from the main gate past the buildings that sprang up after the move."
+    ],
+    "after": [
+     "Reaching the international hall means you crossed the whole new campus. At the old one you'd have looped it several times by now.",
+     "Back in Sinpyeong it was a small yard where you saw every friend's face. I'm glad it grew, and a little wistful."
     ]
-   }
+   },
+   "after": [
+    "국제교육관까지 왔으면 새 캠퍼스 끝까지 온 거네. 옛 캠퍼스였으면 벌써 몇 번 돌았을 거리야.",
+    "신평동 시절엔 친구들 얼굴이 다 보이는 좁은 교정이었지. 넓어진 게 반갑고도 조금 아쉬워."
+   ]
   },
   {
    "id": "marathonneighbor",

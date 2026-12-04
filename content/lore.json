@@ -232,5 +232,70 @@
    "say": "겨울 낙동강 바람은 기숙사 창문 틈을 귀신같이 찾아내요.",
    "sayEn": "The winter wind off the Nakdong finds every gap in the dorm windows."
   }
- ]
+ ],
+ "fortune": {
+  "lines": [
+   {
+    "t": "등굣길 금오지 물빛이 반짝인다. 언덕길도 오늘은 덜 가파르다.",
+    "en": "Geumoji Pond sparkles on the way in. Even the hill feels less steep today."
+   },
+   {
+    "t": "공학 계산기 배터리가 시험 끝날 때까지 버틴다.",
+    "en": "Your engineering calculator battery lasts until the exam is over."
+   },
+   {
+    "t": "금오산 봉우리가 또렷이 보이는 날. 학교 이름이 괜히 자랑스럽다.",
+    "en": "Geumosan's peak is crisp today, and the school's name feels like something to brag about."
+   },
+   {
+    "t": "코드가 한 번에 컴파일된다. 오늘 운은 여기에 다 썼을지도.",
+    "en": "Your code compiles on the first try. That may be all of today's luck."
+   },
+   {
+    "t": "풍동 실험장 바람개비처럼 아이디어가 쉬지 않고 돈다.",
+    "en": "Ideas keep spinning like the pinwheel by the wind tunnel."
+   },
+   {
+    "t": "저녁 낙동강 바람이 시원하다. 산책 한 바퀴로 하루를 접자.",
+    "en": "The evening breeze off the Nakdonggang is cool. Fold up the day with a walk."
+   }
+  ],
+  "items": [
+   {
+    "i": "🪶",
+    "n": "금빛 까마귀 깃털",
+    "en": {
+     "n": "Golden crow feather"
+    }
+   },
+   {
+    "i": "🧮",
+    "n": "공학 계산기",
+    "en": {
+     "n": "Engineering calculator"
+    }
+   },
+   {
+    "i": "🤖",
+    "n": "로봇 바퀴 하나",
+    "en": {
+     "n": "Spare robot wheel"
+    }
+   },
+   {
+    "i": "🔷",
+    "n": "금오청색 볼펜",
+    "en": {
+     "n": "Kumoh Blue pen"
+    }
+   },
+   {
+    "i": "🎐",
+    "n": "풍동 바람개비",
+    "en": {
+     "n": "Wind tunnel pinwheel"
+    }
+   }
+  ]
+ }
 }
