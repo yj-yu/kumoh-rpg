@@ -395,5 +395,137 @@
     "d": "A mic from the festival stage. It feels like a verse is still left in it."
    }
   }
+ ],
+ "folks": [
+  {
+   "id": "pondcommuter",
+   "icon": "🪶",
+   "n": "금오지 등굣길 새내기",
+   "role": "연못 물빛을 보고 언덕을 오르는 1학년",
+   "at": {
+    "area": "^금오지$",
+    "spot": "pond"
+   },
+   "trail": "goldcrow",
+   "find": "feather",
+   "lines": [
+    "등굣길에 금오지 물빛 한 번 보고 언덕 오르는 게 제 하루 시작이에요.",
+    "학교 이름 금오가 금빛 까마귀래요. 구미 금오산이랑 같은 글자고요.",
+    "아까 금빛 깃털 같은 걸 봤는데, 진짜 까마귀 건지는 모르겠어요."
+   ],
+   "en": {
+    "n": "Pond-side commuter freshman",
+    "role": "A first-year who glances at the pond before climbing the hill",
+    "lines": [
+     "My day starts with one look at Geumoji before I climb the hill.",
+     "The school name Geumo means golden crow. Same characters as Geumosan in Gumi.",
+     "I saw something like a golden feather earlier. Not sure it's really a crow's."
+    ]
+   }
+  },
+  {
+   "id": "robotteam",
+   "icon": "🤖",
+   "n": "로봇 대회 준비생",
+   "role": "금오공학제 로봇 대회를 준비하는 2학년",
+   "at": {
+    "near": "^금오공과대학교 테크노관$"
+   },
+   "trail": "festival",
+   "find": "robotpart",
+   "lines": [
+    "10월 금오공학제엔 전국 로봇 대회가 열려. 동네 초중고 학생들도 구경 와.",
+    "로봇이 넘어져도 박수가 제일 큰 날이야. 그래서 넘어지는 게 덜 무서워.",
+    "근데 우리 로봇 바퀴 하나가 없어졌어. 어디서 보면 꼭 알려 줘.",
+    "축제 달력이 궁금하면 학생회관부터 한 바퀴 돌아 봐."
+   ],
+   "en": {
+    "n": "Robot contest team member",
+    "role": "A sophomore preparing for the Kumoh Engineering Festival robot contest",
+    "lines": [
+     "In October, the Kumoh Engineering Festival hosts a national robot contest. Local kids come to watch.",
+     "Even when a robot falls, that's when the applause is loudest. So falling feels less scary.",
+     "But one of our robot's wheels went missing. Tell me if you see it.",
+     "If you're curious about the event calendar, start a loop from the Student Center."
+    ]
+   }
+  },
+  {
+   "id": "droneteam",
+   "icon": "🛸",
+   "n": "엔지니어링 페어 드론 팀",
+   "role": "한 해 동안 만든 드론을 시연한 4학년",
+   "at": {
+    "near": "^금오공대 체육관$"
+   },
+   "find": "drone",
+   "lines": [
+    "2009년부터 해마다 엔지니어링 페어가 이 체육관을 채워요.",
+    "올해 11월엔 설계 작품 111점이 나왔어요. 저희 팀 드론도 그중 하나였고요.",
+    "시연 끝나고 작은 드론 하나가 어디로 날아갔는지 모르겠어요. 프로펠러가 따뜻한 거 보이면 그거예요."
+   ],
+   "en": {
+    "n": "Engineering Fair drone team",
+    "role": "A senior who demoed the drone their team built all year",
+    "lines": [
+     "Since 2009, the Engineering Fair has filled this gym every year.",
+     "This November, 111 design projects were shown. Our team's drone was one of them.",
+     "After the demo, a little drone flew off somewhere. If you find one with warm propellers, that's ours."
+    ]
+   }
+  },
+  {
+   "id": "sinpyeongalum",
+   "icon": "🏫",
+   "n": "신평동 시절 동문",
+   "role": "옛 캠퍼스를 다녔던 졸업생, 정문을 지나는 길",
+   "at": {
+    "near": "^금오공과대학교 정문$",
+    "spot": "gate"
+   },
+   "trail": "moving",
+   "find": "nametag",
+   "lines": [
+    "나는 신평동 캠퍼스 시절에 다녔지. 여기는 그때보다 아홉 배쯤 넓다더군.",
+    "2005년 새 학기부터 학생들이 이 문으로 들어왔다니, 첫날엔 다들 길을 한 번씩 잃었겠어.",
+    "1980년 첫 입학식엔 기계과, 전자과에 160명씩이었어. 그때 명찰 하나가 이 근처에 떨어져 있다던데.",
+    "이사 뒤로 하나씩 늘어난 건물들, 정문에서부터 걸어 보게."
+   ],
+   "en": {
+    "n": "Sinpyeong-era alum",
+    "role": "A graduate of the old campus, passing by the main gate",
+    "lines": [
+     "I studied at the old Sinpyeong-dong campus. I hear this one is about nine times bigger.",
+     "Students first came through this gate in spring 2005. Everyone must have gotten lost once on day one.",
+     "At the first entrance ceremony in 1980, mechanical and electronic engineering took 160 each. Someone says a name tag from then is lying around here.",
+     "Walk from the main gate past the buildings that sprang up after the move."
+    ]
+   }
+  },
+  {
+   "id": "marathonneighbor",
+   "icon": "🏃",
+   "n": "대동제 마라톤 주민",
+   "role": "해마다 학생들과 같이 달리는 동네 주민",
+   "at": {
+    "area": "^금오공대 대운동장$",
+    "spot": "field"
+   },
+   "find": "bib",
+   "lines": [
+    "동네 사는 사람이에요. 대동제 때 학생들이랑 같이 마라톤을 뛰어요.",
+    "과제에 쫓기던 다리들이 생각보다 빨라서 해마다 놀라요.",
+    "완주 도장 찍힌 번호표가 하나 떨어져 있던데, 주인이 아쉬워하겠네요."
+   ],
+   "en": {
+    "n": "Festival marathon neighbor",
+    "role": "A local who runs with students every year",
+    "lines": [
+     "I live nearby. During the spring festival I run the marathon with the students.",
+     "Legs that were chasing deadlines turn out faster than I expect, every single year.",
+     "I saw a race bib with a finisher's stamp on the ground. Its owner must miss it."
+    ]
+   }
+  }
  ]
 }
