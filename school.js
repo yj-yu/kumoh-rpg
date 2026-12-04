@@ -192,7 +192,7 @@ Object.assign(window.SCHOOL, {
 
 /* school-landmarks: 대표 랜드마크(campus-landmarks.js가 읽는다). 자리는 OSM 노드와 길, 모양은 공개 자료 설명을 보고 단순화한 것 */
 window.SCHOOL.landmarks = [
- {"id": "gate", "kind": "gate", "style": "frame", "at": [332.5, 419.2], "name": ["금오공과대학교 정문", "Kumoh Main Gate"], "plate": ["국립금오공과대학교", "KUMOH NATIONAL INSTITUTE OF TECHNOLOGY"], "about": ["금오공과대학교 정문. 학교 이름판 아래로 오늘도 많은 사람이 드나들어요.", "Kumoh Main Gate. Plenty of people pass under the school sign every day."]},
+ {"id": "gate", "kind": "gate", "style": "parts", "at": [332.5, 419.2], "name": ["금오공과대학교 정문", "Kumoh Main Gate"], "plate": ["국립금오공과대학교", "KUMOH NATIONAL INSTITUTE OF TECHNOLOGY"], "about": ["가는 회색 기둥들이 길 위로 얇은 콘크리트 평지붕 판을 받치고 있는 정문이에요. 가운데 기둥 아래 화단에는 선돌이 하나 서 있어요.", "Slim grey pillars hold a thin concrete slab over the road. A standing stone sits in the planting bed at the foot of the middle pillar."], "w": 26, "rot": 24.5, "parts": [{"t": "box", "s": [27.5, 0.8, 4.6], "p": [0, 7.6, 0], "c": "#b7b8b6"}, {"t": "box", "s": [27.7, 0.2, 4.8], "p": [0, 8.05, 0], "c": "#a5a6a4"}, {"t": "box", "s": [0.8, 7.6, 0.8], "p": [0, 3.8, 0], "c": "#a9aaa8"}, {"t": "box", "s": [0.8, 7.6, 0.8], "p": [13, 3.8, 0], "c": "#a9aaa8", "m": 1}, {"t": "plate", "s": [12, 0.55], "p": [0, 7.6, 2.32], "bg": "#b7b8b6", "fg": "#1d3c6a"}, {"t": "box", "s": [1.2, 3.0, 0.9], "p": [1.4, 1.5, 1.6], "c": "#cfd0cc", "r": [0, 18, 4]}, {"t": "ball", "s": [1.3, 1], "p": [1.2, 0.3, 1.4], "c": "#3d6b3f", "k": [1.6, 0.4, 1.2]}]},
  {"id": "fountain", "kind": "fountain", "at": [162.2, -121.9], "name": ["분수대 광장", "Fountain Plaza"], "about": ["학생들이 쉬어 가는 분수대 광장.", "The fountain plaza where students take a break."], "r": 5},
  {"id": "mascot", "kind": "animal", "at": [250, 330]}
 ];
