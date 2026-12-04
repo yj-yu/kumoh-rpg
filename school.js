@@ -210,3 +210,5 @@ window.SCHOOL.shuttle = Object.assign({ loop: "east", name: ["교내 순환 셔�
   ] }, window.SCHOOL.shuttle || {});
 // 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
 window.SCHOOL.menu = [["구미 라면", "Gumi ramen", "🍜", 1.2, 90], ["돼지국밥", "Pork and rice soup", "🍲", 1.14, 190]];
+// school-facades: 건물 외벽 종류(campus-facades.js가 읽는다). 근거: 대한건축학회 논문(금오공대 캠퍼스 건축물 이미지평가)에 강의동(테크노관)과 학생회관은 적벽돌, 대학본부는 은색 알루미늄 판과 복층유리, 도서관은 회색 화강석과 녹색 유리라고 나옴
+window.SCHOOL.facades = { mix: { brick: .55, glass: .2, ribbon: .15, stone: .1 }, names: [["^본관$", "glass"], ["도서관", "stone"], ["테크노관", "brick"], ["학생회관", "brick"]] };
