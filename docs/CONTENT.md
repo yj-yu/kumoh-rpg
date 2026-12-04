@@ -34,3 +34,12 @@
 - 대학 공식 우수연구실 소개: 건축물의 바람 영향을 연구하는 풍동실험 시설. https://www.kumoh.ac.kr/ko/sub05_01_04.do
 - 장소: 기존 campus.json의 학생회관, 풍동실험장, 공동실험실습관, 산학협력관 (OpenStreetMap, 위 출처 표 참고). 실제 실험실 출입을 요구하지 않는다.
 - 안내판 과제, 학생 NPC 두 명, 가상 측정값과 비교 기록 카드는 모두 창작이다. 실제 설치, 연구 결과나 시설 안전 평가로 표현하지 않는다.
+
+## 다듬기 출처 (2026-12-04)
+
+| 내용 | 출처 |
+| --- | --- |
+| 학생 7,466명(학부 6,816, 대학원 650), 전임 교원 207명, 2004년 12월 30일 양호동 이전 | 영어 위키백과 「Kumoh National Institute of Technology」 https://en.wikipedia.org/wiki/Kumoh_National_Institute_of_Technology |
+| 2027학년도 수시 1,187명(83.4%), AX융합학과 59명, 반도체소부장전공 15명, 첨단융합대학과 미래융합대학 신설 | 머니투데이 2026-07-31 https://www.mt.co.kr/policy/2026/07/31/2026073113101964701 |
+
+lore.json에 더한 near 대사 12개와 talk 4개는 지어낸 분위기 문장이다. 건물 이름은 campus.json(OpenStreetMap)을 따랐다.

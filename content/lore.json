@@ -52,6 +52,22 @@
   {
    "t": "분수대 광장에서 만나자고 하면 길 잃을 일이 없어요.",
    "en": "Say 'meet at the fountain plaza' and nobody gets lost."
+  },
+  {
+   "t": "학교 앞 버스 정류장 이름이 금오공과대학교종점이에요. 졸아도 내릴 곳은 안 놓쳐요.",
+   "en": "The bus stop out front is the Kumoh terminus. Even if I doze off, I can't miss my stop."
+  },
+  {
+   "t": "낙동강 자전거길이 바로 옆이라 주말엔 자전거 타는 친구들이 많아요.",
+   "en": "The Nakdonggang bike path is right next door, so lots of friends ride on weekends."
+  },
+  {
+   "t": "겨울엔 금오산 쪽에서 바람이 불어와요. 풍동실험장 안 가도 바람은 실컷 맞아요.",
+   "en": "In winter the wind comes off Geumosan. No need for the wind tunnel to feel a gale."
+  },
+  {
+   "t": "내년엔 반도체 전공이 생긴대요. 구미 공장 불빛이 더 가까워지는 느낌이에요.",
+   "en": "A semiconductor track opens next year. The Gumi factory lights feel a little closer."
   }
  ],
  "near": [
@@ -89,6 +105,66 @@
    "rx": "디지털관|테크노관|글로벌관",
    "t": "강의동 복도엔 늘 누군가 노트북 펴고 디버깅하고 있어요.",
    "en": "Someone in the hallway is always debugging on a laptop."
+  },
+  {
+   "rx": "학생식당|푸름관 식당",
+   "t": "식판 들고 줄 서 있으면 앞사람 노트북 화면에 회로도가 떠 있어요.",
+   "en": "Standing in the tray line, I can see a circuit diagram on the laptop of the person ahead."
+  },
+  {
+   "rx": "교직원식당",
+   "t": "점심 메뉴판을 보고 오늘 오후를 버틸 힘을 계산해요.",
+   "en": "I read the lunch menu and calculate how much afternoon I can survive."
+  },
+  {
+   "rx": "에디슨관",
+   "t": "건물 이름이 에디슨관이라 그런지 실패한 시제품도 덜 부끄러워요.",
+   "en": "With a name like Edison Hall, failed prototypes feel a little less embarrassing."
+  },
+  {
+   "rx": "벤처창업관",
+   "t": "벤처창업관 앞을 지나면 괜히 사업 아이디어 하나 떠올려 보게 돼요.",
+   "en": "Walking past the Venture Startup Center, I catch myself brainstorming a business idea."
+  },
+  {
+   "rx": "국제교육관",
+   "t": "국제교육관 근처에선 여러 나라 말로 과제 마감 얘기가 들려요.",
+   "en": "Near the International Education Center you hear deadline talk in several languages."
+  },
+  {
+   "rx": "산학협력관",
+   "t": "산학협력관 회의실엔 구미 공장에서 온 질문이 쌓여 있대요.",
+   "en": "They say the meeting rooms in the Industry Cooperation Center are stacked with questions from Gumi factories."
+  },
+  {
+   "rx": "공동실험실습관",
+   "t": "실습관 문 앞에서 보안경 챙겼는지 한 번 더 확인해요.",
+   "en": "At the lab building door I double-check that I brought my safety glasses."
+  },
+  {
+   "rx": "대운동장|육상 트랙",
+   "t": "대운동장 트랙 몇 바퀴면 시험 걱정이 땀으로 빠져나가요.",
+   "en": "A few laps on the main field track and the exam worries sweat right out."
+  },
+  {
+   "rx": "야외음악당",
+   "t": "대동제 때 야외음악당 계단은 앉을 자리가 없어요.",
+   "en": "During the May festival there isn't a free step left at the outdoor stage."
+  },
+  {
+   "rx": "금오지",
+   "t": "금오지 물가에 앉아 있으면 오리가 제 코드 리뷰를 해 주는 것 같아요.",
+   "en": "Sitting by Geumoji Pond, it feels like the ducks are reviewing my code."
+  },
+  {
+   "rx": "학군단",
+   "t": "아침 일찍 학군단 쪽에서 구령 소리가 들리면 오늘도 시작이에요.",
+   "en": "When drill calls echo from the ROTC side early in the morning, the day has begun."
+  },
+  {
+   "rx": "빨래방",
+   "t": "빨래 돌려놓고 기다리는 사이 과제 한 문제는 풀 수 있어요.",
+   "en": "While the laundry spins, I can solve one homework problem."
   }
  ],
  "seasons": [
