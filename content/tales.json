@@ -527,5 +527,20 @@
     ]
    }
   }
+ ],
+ "clubs": [
+  null,
+  null,
+  null,
+  null,
+  {
+   "n": "자작자동차 동아리 Auto-Mania",
+   "d": "직접 설계한 차를 깎고 용접해 대학생 자작자동차대회에 나간다. 천막 옆에 바퀴 하나가 서 있다.",
+   "en": {
+    "n": "Auto-Mania student car club",
+    "d": "They design, machine and weld their own car for the national student formula contest. A spare wheel leans against the tent."
+   }
+  },
+  null
  ]
 }
