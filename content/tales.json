@@ -1,737 +1,859 @@
 {
- "note": "학교 이야기 길과 명물 찾기(campus-tales.js). 공개 자료로 확인한 내용만, 실존 인물 이름 금지. 출처 docs/CONTENT.md 「이야기 길」.",
- "trails": [
-  {
-   "id": "moving",
-   "icon": "🚚",
-   "n": "신평동에서 양호동으로",
-   "intro": "학교는 1980년 구미 신평동에서 문을 열었고, 2005년 초 지금의 양호동 언덕으로 이사를 마쳤다. 새 캠퍼스는 옛 캠퍼스보다 아홉 배쯤 넓다. 이사 뒤로 하나씩 늘어난 건물을 따라 걸어 보자.",
-   "xp": 80,
-   "steps": [
+  "note": "학교 이야기 길과 명물 찾기(campus-tales.js). 공개 자료로 확인한 내용만, 실존 인물 이름 금지. 출처 docs/CONTENT.md 「이야기 길」.",
+  "trails": [
     {
-     "at": {
-      "near": "^금오공과대학교 정문$",
-      "spot": "gate"
-     },
-     "n": "정문",
-     "t": "1998년 12월에 첫 삽을 뜬 공사가 6년쯤 이어졌고, 2005년 새 학기부터 학생들이 이 문으로 들어왔다. 첫 등굣길엔 다들 길을 한 번씩 잃었을 것이다.",
-     "en": {
-      "n": "Main Gate",
-      "t": "Construction broke ground in December 1998 and ran about six years. From the spring 2005 term, students came in through this gate. On that first morning, everyone probably got lost at least once."
-     }
+      "id": "moving",
+      "icon": "🚚",
+      "n": "신평동에서 양호동으로",
+      "intro": "학교는 1980년 구미 신평동에서 문을 열었고, 2005년 초 지금의 양호동 언덕으로 이사를 마쳤다. 새 캠퍼스는 옛 캠퍼스보다 아홉 배쯤 넓다. 이사 뒤로 하나씩 늘어난 건물을 따라 걸어 보자.",
+      "xp": 80,
+      "steps": [
+        {
+          "at": {
+            "near": "^금오공과대학교 정문$",
+            "spot": "gate"
+          },
+          "n": "정문",
+          "t": "1998년 12월에 첫 삽을 뜬 공사가 6년쯤 이어졌고, 2005년 새 학기부터 학생들이 이 문으로 들어왔다. 첫 등굣길엔 다들 길을 한 번씩 잃었을 것이다.",
+          "en": {
+            "n": "Main Gate",
+            "t": "Construction broke ground in December 1998 and ran about six years. From the spring 2005 term, students came in through this gate. On that first morning, everyone probably got lost at least once."
+          }
+        },
+        {
+          "at": {
+            "near": "도서관$"
+          },
+          "n": "도서관",
+          "t": "이사 첫 단계에 공학관들, 학생회관과 함께 지은 건물이다. 책보다 먼저 자리를 잡은 게 시험 기간의 공학 계산기들이라는 말도 있다.",
+          "en": {
+            "n": "Library",
+            "t": "Built in the first phase of the move, together with the engineering halls and the Student Union. Some say the first things to settle in weren't books but exam season calculators."
+          }
+        },
+        {
+          "at": {
+            "near": "^본관$"
+          },
+          "n": "본관",
+          "t": "본관과 강당은 2011년 1월에 문을 열었다. 학교가 이사를 온 지 여섯 해 만에 살림의 중심이 제자리를 찾은 셈이다.",
+          "en": {
+            "n": "Main Building",
+            "t": "The Main Building and its auditorium opened in January 2011. Six years after the move, the school's household finally had its center."
+          }
+        },
+        {
+          "at": {
+            "near": "^산학협력관$"
+          },
+          "n": "산학협력관",
+          "t": "2018년에 문을 연 건물. 구미 국가산업단지가 가까운 학교답게 기업과 함께하는 연구가 여기서 자란다.",
+          "en": {
+            "n": "Industry Academic Cooperation Building",
+            "t": "Opened in 2018. With the Gumi National Industrial Complex next door, research done hand in hand with companies grows here."
+          }
+        },
+        {
+          "at": {
+            "near": "^국제교육관$"
+          },
+          "n": "국제교육관",
+          "t": "2020년 2월에 문을 연 막내 건물 가운데 하나. 신평동 시절 두 학과로 시작한 학교가 이제 세계에서 온 학생을 맞는다.",
+          "en": {
+            "n": "International Education Building",
+            "t": "One of the youngest buildings, opened in February 2020. A school that began with two departments in Sinpyeong now welcomes students from around the world."
+          }
+        }
+      ],
+      "quiz": {
+        "q": "양호동 캠퍼스는 옛 신평동 캠퍼스의 몇 배쯤 넓을까요?",
+        "o": [
+          "두 배",
+          "아홉 배",
+          "스무 배"
+        ],
+        "a": 1,
+        "en": {
+          "q": "About how many times larger is the Yangho campus than the old Sinpyeong campus?",
+          "o": [
+            "Twice",
+            "Nine times",
+            "Twenty times"
+          ]
+        }
+      },
+      "en": {
+        "n": "From Sinpyeong to Yangho",
+        "intro": "The school opened in Sinpyeong, Gumi, in 1980 and finished moving to the Yangho hillside in early 2005. The new campus is about nine times bigger. Follow the buildings that went up one by one after the move."
+      }
     },
     {
-     "at": {
-      "near": "도서관$"
-     },
-     "n": "도서관",
-     "t": "이사 첫 단계에 공학관들, 학생회관과 함께 지은 건물이다. 책보다 먼저 자리를 잡은 게 시험 기간의 공학 계산기들이라는 말도 있다.",
-     "en": {
-      "n": "Library",
-      "t": "Built in the first phase of the move, together with the engineering halls and the Student Union. Some say the first things to settle in weren't books but exam season calculators."
-     }
+      "id": "festival",
+      "icon": "🎪",
+      "n": "대동제부터 엔지니어링 페어까지",
+      "intro": "5월 개교기념일 무렵엔 금오대동제가, 10월엔 금오공학제가 열린다. 늦가을엔 한 해 동안 만든 작품을 펼쳐 놓는 엔지니어링 페어가 있다. 1년 행사 달력을 걸어서 넘겨 보자.",
+      "xp": 75,
+      "steps": [
+        {
+          "at": {
+            "near": "^학생회관$"
+          },
+          "n": "학생회관",
+          "t": "행사 준비는 늘 여기서 시작된다. 부스 배치도를 들고 뛰어다니는 사람이 보이면 축제가 가깝다는 뜻이다.",
+          "en": {
+            "n": "Student Union",
+            "t": "Event prep always starts here. When you see someone running around with a booth map, the festival is close."
+          }
+        },
+        {
+          "at": {
+            "near": "야외음악당"
+          },
+          "n": "야외음악당",
+          "t": "5월 22일 개교기념일 무렵 금오대동제의 무대가 서는 곳. 해가 지면 계단 객석이 노래 소리로 꽉 찬다.",
+          "en": {
+            "n": "Open Air Music Hall",
+            "t": "Around Founding Day on May 22, the Geumo festival stage goes up here. After sunset the stepped seats fill with singing."
+          }
+        },
+        {
+          "at": {
+            "area": "^금오공대 대운동장$",
+            "spot": "field"
+          },
+          "n": "대운동장",
+          "t": "대동제 때는 지역 주민과 함께 뛰는 마라톤도 열린다. 과제에 쫓기던 다리로 동네 분들과 나란히 달려 보는 날이다.",
+          "en": {
+            "n": "Main Field",
+            "t": "During the festival there's even a marathon run with local residents. A day to run side by side with neighbors on legs usually busy chasing deadlines."
+          }
+        },
+        {
+          "at": {
+            "near": "^금오공과대학교 테크노관$"
+          },
+          "n": "테크노관",
+          "t": "10월 금오공학제에는 전국 로봇 대회가 열리고 동네 초중고 학생도 구경을 온다. 로봇이 넘어져도 박수가 제일 큰 날이다.",
+          "en": {
+            "n": "Techno Hall",
+            "t": "At the October Geumo Engineering Festival there's a national robot contest, and local schoolkids come to watch. Even when a robot falls over, it gets the loudest applause."
+          }
+        },
+        {
+          "at": {
+            "near": "^금오공대 체육관$"
+          },
+          "n": "체육관",
+          "t": "2009년부터 해마다 열리는 엔지니어링 페어가 이 체육관을 채운다. 2026년 11월엔 한 해 동안 만든 설계 작품 111점이 드론과 회로를 앞세우고 나왔다.",
+          "en": {
+            "n": "Gymnasium",
+            "t": "Since 2009, the yearly Engineering Fair fills this gym. In November 2026, 111 design projects from the past year came out, drones and circuits leading the way."
+          }
+        }
+      ],
+      "quiz": {
+        "q": "금오공학제 때 열리는 전국 대회는 무엇일까요?",
+        "o": [
+          "로봇 대회",
+          "바둑 대회",
+          "요리 대회"
+        ],
+        "a": 0,
+        "en": {
+          "q": "What national contest is held during the Geumo Engineering Festival?",
+          "o": [
+            "A robot contest",
+            "A baduk contest",
+            "A cooking contest"
+          ]
+        }
+      },
+      "en": {
+        "n": "From Spring Festival to Engineering Fair",
+        "intro": "Around Founding Day in May comes the Geumo Daedongje festival, in October the Geumo Engineering Festival, and in late autumn the Engineering Fair showing off a year of student builds. Flip through the year's calendar on foot."
+      }
     },
     {
-     "at": {
-      "near": "^본관$"
-     },
-     "n": "본관",
-     "t": "본관과 강당은 2011년 1월에 문을 열었다. 학교가 이사를 온 지 여섯 해 만에 살림의 중심이 제자리를 찾은 셈이다.",
-     "en": {
-      "n": "Main Building",
-      "t": "The Main Building and its auditorium opened in January 2011. Six years after the move, the school's household finally had its center."
-     }
+      "id": "goldcrow",
+      "icon": "✨",
+      "n": "금빛 까마귀 산책",
+      "intro": "학교 이름 금오는 한자로 金烏, 금빛 까마귀다. 구미의 금오산과 같은 글자를 쓴다. 바람과 물이 있는 곳을 따라 머리를 식히며 걸어 보자.",
+      "xp": 70,
+      "steps": [
+        {
+          "at": {
+            "area": "^금오지$",
+            "spot": "pond"
+          },
+          "n": "금오지",
+          "t": "정문 바로 옆 연못. 등굣길에 물빛을 한 번 보고 언덕을 오르는 게 하루의 시작이다. 학교 이름을 한 글자도 안 바꾸고 붙인 연못이다.",
+          "en": {
+            "n": "Geumoji Pond",
+            "t": "The pond right by the main gate. A glance at the water before climbing the hill is how the day begins. It carries the school's name without changing a letter."
+          }
+        },
+        {
+          "at": {
+            "area": "^분수대 광장$",
+            "spot": "park"
+          },
+          "n": "분수대 광장",
+          "t": "강의동 사이 광장. 여기서 보자고 하면 길 잃을 일이 없어서 약속 장소 1순위다.",
+          "en": {
+            "n": "Fountain Plaza",
+            "t": "The plaza between lecture halls. Say meet me here and nobody gets lost, so it's everyone's go-to meeting spot."
+          }
+        },
+        {
+          "at": {
+            "near": "^풍동실험장$",
+            "spot": "wind"
+          },
+          "n": "풍동실험장",
+          "t": "바람을 일부러 만들어 날개와 차체를 시험하는 곳. 다른 학교 산책길엔 꽃이 있다면 여기엔 바람 시험장이 있다.",
+          "en": {
+            "n": "Wind Tunnel Lab",
+            "t": "A place that makes wind on purpose to test wings and car bodies. Other campuses have flower beds on their walking paths. This one has a wind tunnel."
+          }
+        },
+        {
+          "at": {
+            "near": "^본관$"
+          },
+          "n": "상징 마크",
+          "t": "본관 앞 깃발의 학교 마크는 금오의 ㄱ과 ㅇ을 합친 모양이다. 네모는 물질의 가치, 동그라미는 정신의 가치를 뜻한다고 한다.",
+          "en": {
+            "n": "School emblem",
+            "t": "The emblem on the flags by the Main Building merges the Korean letters for G and O from Geumo. The square stands for material value, the circle for the value of the mind."
+          }
+        }
+      ],
+      "quiz": {
+        "q": "학교 이름 금오(金烏)는 무슨 뜻일까요?",
+        "o": [
+          "금빛 거북",
+          "금빛 까마귀",
+          "금으로 된 산"
+        ],
+        "a": 1,
+        "en": {
+          "q": "What does the school name Geumo (金烏) mean?",
+          "o": [
+            "Golden turtle",
+            "Golden crow",
+            "Mountain of gold"
+          ]
+        }
+      },
+      "en": {
+        "n": "Golden Crow Walk",
+        "intro": "Geumo, the school's name, is written 金烏 in Chinese characters: golden crow, the same as Geumosan mountain in Gumi. Clear your head along the places with wind and water."
+      }
     },
     {
-     "at": {
-      "near": "^산학협력관$"
-     },
-     "n": "산학협력관",
-     "t": "2018년에 문을 연 건물. 구미 국가산업단지가 가까운 학교답게 기업과 함께하는 연구가 여기서 자란다.",
-     "en": {
-      "n": "Industry Academic Cooperation Building",
-      "t": "Opened in 2018. With the Gumi National Industrial Complex next door, research done hand in hand with companies grows here."
-     }
+      "id": "wind-sign",
+      "icon": "🎐",
+      "n": "바람을 읽는 안내판",
+      "intro": "창작 캡스톤 이야기: 구미 양호캠퍼스를 처음 걷는 사람도 쉽게 길을 찾도록, 바람에 흔들리는 작은 안내판 모형을 개선하는 팀을 도와주세요. 모든 실험은 게임 속 가상 모형과 자료로 진행해요.",
+      "xp": 85,
+      "steps": [
+        {
+          "at": {
+            "near": "^학생회관$"
+          },
+          "n": "학생회관",
+          "t": "팀의 종이 안내판에는 작은 글씨와 낯선 약어가 가득하다. 방문객이 읽기 쉬운 큰 글씨, 방향 화살표, 그림을 함께 넣기로 한다. 이제 가상의 바람 시험 결과를 확인하자.",
+          "en": {
+            "n": "Student Union",
+            "t": "The team's paper sign is crowded with tiny text and unfamiliar abbreviations. You decide to add large lettering, directional arrows and pictograms. Next, check the simulated wind-test results."
+          }
+        },
+        {
+          "at": {
+            "near": "^풍동실험장$"
+          },
+          "n": "풍동실험장",
+          "t": "실제 학교에는 건축물의 바람 영향을 연구하는 풍동실험 시설이 있다. 이 창작 과제에서는 실험실에 들어가지 않고 가상 모형 A와 B의 기록을 받는다. 같은 바람에서 A는 8칸, B는 3칸 흔들렸다. B가 덜 흔들렸지만 한 번의 결과만으로 결론 내리지 않기로 한다.",
+          "en": {
+            "n": "Wind tunnel laboratory",
+            "t": "The university has wind-tunnel facilities for studying wind effects on buildings. In this fictional project you receive simulated results for models A and B without entering the lab. In the same wind, A swayed eight units and B three. B swayed less, but the team agrees not to rely on a single result."
+          }
+        },
+        {
+          "at": {
+            "near": "^공동실험실습관$"
+          },
+          "n": "공동실험실습관",
+          "t": "가상의 반복 시험에서도 B의 흔들림이 더 작았다. 팀은 읽기 편한지와 흔들림을 별도로 기록한다. 실제 시설을 설치하거나 평가하는 과제가 아니라 작은 모형을 비교하는 연습이다.",
+          "en": {
+            "n": "Joint Laboratory Building",
+            "t": "In repeated simulated trials, B still swayed less. The team records legibility and sway separately. This is an exercise comparing small models, not an assessment or installation of real facilities."
+          }
+        },
+        {
+          "at": {
+            "near": "^산학협력관$"
+          },
+          "n": "산학협력관",
+          "t": "창작 발표회에서 안내판 모형과 비교 기록을 소개한다. 관람객에게 그림과 글씨가 함께 있는 이유를 설명하고, 다음 팀이 같은 시험을 반복할 수 있도록 기록을 남긴다.",
+          "en": {
+            "n": "Industry-Academic Cooperation Building",
+            "t": "At the fictional showcase, present the sign models and comparison records. Explain why symbols and text appear together, and leave notes so the next team can repeat the same test."
+          }
+        }
+      ],
+      "quiz": {
+        "q": "가상의 모형 비교에서 더 믿을 만한 결과를 얻는 방법은?",
+        "o": [
+          "색이 마음에 드는 모형을 고른다",
+          "같은 조건에서 반복하고 결과를 기록한다",
+          "한 번의 결과만 남긴다"
+        ],
+        "a": 1,
+        "en": {
+          "q": "How can we make the fictional model comparison more reliable?",
+          "o": [
+            "Choose the model with your favorite color",
+            "Repeat under the same conditions and record the results",
+            "Keep only the result of one trial"
+          ]
+        }
+      },
+      "en": {
+        "n": "A sign that reads the wind",
+        "intro": "Fictional capstone story: help a team improve a small sign model that sways in the wind, so first-time visitors can find their way around the Yangho campus. All experiments use fictional models and simulated data."
+      }
     },
     {
-     "at": {
-      "near": "^국제교육관$"
-     },
-     "n": "국제교육관",
-     "t": "2020년 2월에 문을 연 막내 건물 가운데 하나. 신평동 시절 두 학과로 시작한 학교가 이제 세계에서 온 학생을 맞는다.",
-     "en": {
-      "n": "International Education Building",
-      "t": "One of the youngest buildings, opened in February 2020. A school that began with two departments in Sinpyeong now welcomes students from around the world."
-     }
+      "id": "chip-story",
+      "icon": "🔬",
+      "n": "손바닥 위의 반도체",
+      "intro": "금오공대의 반도체 융합교육을 모티브로 만든 창작 이야기. 가상의 학생 전시팀과 함께 소재, 장비, 회로가 어떤 역할을 하는지 알아보고 처음 보는 사람도 이해할 수 있는 전시 카드를 완성하자. 실험실에는 들어가지 않아도 된다.",
+      "xp": 90,
+      "steps": [
+        {
+          "at": {
+            "near": "^금오공과대학교 테크노관$"
+          },
+          "n": "테크노관",
+          "t": "전시팀이 손바닥만 한 모형 칩을 들고 있다. 첫 장에는 소재의 특성이 부품의 성능에 영향을 준다는 내용을 적자. 모형이 너무 귀여워서 전시팀은 벌써 이름을 붙이려 한다.",
+          "en": {
+            "n": "Techno Hall",
+            "t": "The exhibit team holds a palm-sized model chip. On the first card, explain how material properties affect component performance. The model is so cute that the team is already trying to name it."
+          }
+        },
+        {
+          "at": {
+            "near": "^에디슨관$"
+          },
+          "n": "에디슨관",
+          "t": "실제 대학의 반도체 공정 실습 장소로 안내된 건물이다. 여기서는 가상의 전시 카드만 읽는다. 장비는 정밀한 제작과 측정을 돕고, 기록은 결과를 비교할 수 있게 한다.",
+          "en": {
+            "n": "Edison Hall",
+            "t": "The university lists this building as a site for semiconductor process training. Here, read only a fictional exhibit card. Equipment supports precise fabrication and measurement; records make results comparable."
+          }
+        },
+        {
+          "at": {
+            "near": "^금오공과대학교 디지털관$"
+          },
+          "n": "디지털관",
+          "t": "회로 카드를 찾아보자. 여러 부품이 연결되어 신호를 처리하는 역할을 그림으로 설명한다. 전시팀의 첫 설명은 너무 길어서 그림 한 장으로 다시 정리했다.",
+          "en": {
+            "n": "Digital Hall",
+            "t": "Find the circuit card. Its diagram explains how connected components process signals. The team's first explanation was so long that they replaced it with a single illustration."
+          }
+        },
+        {
+          "at": {
+            "near": "^벤처창업관$"
+          },
+          "n": "벤처창업관",
+          "t": "가상의 전시 카드 세 장을 한데 모았다. 소재, 장비, 회로는 서로 다른 역할을 한다. 이제 관람객에게 한 문장씩 설명해 보자.",
+          "en": {
+            "n": "Venture Startup Hall",
+            "t": "The three fictional exhibit cards are assembled. Materials, equipment and circuits play different roles. Now explain each one to a visitor in a single sentence."
+          }
+        }
+      ],
+      "quiz": {
+        "q": "전시에서 소재, 장비, 회로를 함께 설명하는 이유는?",
+        "o": [
+          "세 가지가 모두 같은 역할이라서",
+          "서로 다른 역할이 연결되어 하나의 기술을 이루기 때문에",
+          "모형 칩에 이름을 붙이기 위해서"
+        ],
+        "a": 1,
+        "en": {
+          "q": "Why explain materials, equipment and circuits together?",
+          "o": [
+            "They all do the same job",
+            "Their different roles connect to form one technology",
+            "To give the model chip a name"
+          ]
+        }
+      },
+      "en": {
+        "n": "A Chip in Your Palm",
+        "intro": "A fictional story inspired by Kumoh's interdisciplinary semiconductor education. Join a student exhibit team to explore the roles of materials, equipment and circuits, then make a card a first-time visitor can understand. No laboratory entry is needed."
+      }
     }
-   ],
-   "quiz": {
-    "q": "양호동 캠퍼스는 옛 신평동 캠퍼스의 몇 배쯤 넓을까요?",
-    "o": [
-     "두 배",
-     "아홉 배",
-     "스무 배"
-    ],
-    "a": 1,
-    "en": {
-     "q": "About how many times larger is the Yangho campus than the old Sinpyeong campus?",
-     "o": [
-      "Twice",
-      "Nine times",
-      "Twenty times"
-     ]
+  ],
+  "finds": [
+    {
+      "id": "feather",
+      "icon": "🪶",
+      "n": "금빛 까마귀 깃털",
+      "d": "학교 이름 금오, 금빛 까마귀가 떨어뜨리고 간 깃털 하나.",
+      "at": {
+        "area": "^금오지$"
+      },
+      "en": {
+        "n": "Golden crow feather",
+        "d": "A feather dropped by the golden crow the school is named after.",
+        "h": "By the pond that shimmers on the walk to class"
+      },
+      "h": "등굣길에 물빛 반짝이는 못가"
+    },
+    {
+      "id": "bluepaint",
+      "icon": "🎨",
+      "n": "금오청색 물감",
+      "d": "학교 색 금오청색. 첨단 기술과 믿음, 젊음을 담았다고 한다.",
+      "at": {
+        "near": "^본관$"
+      },
+      "en": {
+        "n": "Geumo Blue paint",
+        "d": "The school color, Geumo Blue, said to carry high tech, trust and youth.",
+        "h": "The main building that flies the school color first"
+      },
+      "h": "학교 색을 가장 먼저 내건 본부 건물"
+    },
+    {
+      "id": "badge",
+      "icon": "🔷",
+      "n": "ㄱㅇ 배지",
+      "d": "ㄱ과 ㅇ을 합친 학교 마크 배지. 네모와 동그라미가 하나로 붙어 있다.",
+      "at": {
+        "area": "^분수대 광장$"
+      },
+      "en": {
+        "n": "G-O badge",
+        "d": "A badge of the school mark joining G and O, a square and a circle in one.",
+        "h": "In the middle of the plaza where water shoots up"
+      },
+      "h": "물줄기 솟는 광장 한가운데"
+    },
+    {
+      "id": "calc",
+      "icon": "🧮",
+      "n": "공학 계산기",
+      "d": "시험 기간엔 배터리가 체력이다. 하나 더 챙겨 두자.",
+      "at": {
+        "near": "도서관$"
+      },
+      "en": {
+        "n": "Engineering calculator",
+        "d": "During exams its battery is your stamina. Keep a spare.",
+        "h": "The place whose lights stay on the night before exams"
+      },
+      "h": "시험 전날 불이 꺼지지 않는 곳"
+    },
+    {
+      "id": "robotpart",
+      "icon": "🤖",
+      "n": "로봇 대회 부품",
+      "d": "금오공학제 로봇 대회에서 떨어져 나온 바퀴 하나. 주인을 찾고 있다.",
+      "at": {
+        "near": "^금오공과대학교 테크노관$"
+      },
+      "en": {
+        "n": "Robot contest part",
+        "d": "A wheel that came off at the Engineering Festival robot contest. It's looking for its owner.",
+        "h": "Near the building named for technology"
+      },
+      "h": "기술 이름을 단 건물 근처"
+    },
+    {
+      "id": "bib",
+      "icon": "🏃",
+      "n": "대동제 마라톤 번호표",
+      "d": "주민과 같이 뛰는 대동제 마라톤 번호표. 완주 도장이 찍혀 있다.",
+      "at": {
+        "area": "^금오공대 대운동장$"
+      },
+      "en": {
+        "n": "Festival marathon bib",
+        "d": "A bib from the festival marathon run with neighbors, stamped finished.",
+        "h": "On the track where students run with neighbors"
+      },
+      "h": "주민과 함께 뛰는 트랙 위"
+    },
+    {
+      "id": "pinwheel",
+      "icon": "🌀",
+      "n": "풍동 바람개비",
+      "d": "풍동실험장 앞에서 혼자 신나게 돌고 있다.",
+      "at": {
+        "near": "^풍동실험장$"
+      },
+      "en": {
+        "n": "Wind tunnel pinwheel",
+        "d": "Spinning away happily by itself outside the wind tunnel.",
+        "h": "In front of the lab that makes its own wind"
+      },
+      "h": "인공 바람을 일으키는 실험장 앞"
+    },
+    {
+      "id": "nametag",
+      "icon": "🏷️",
+      "n": "1980 입학식 명찰",
+      "d": "첫 입학식 날의 명찰. 그해 신입생은 기계과와 전자과에 160명씩이었다.",
+      "at": {
+        "near": "^금오공과대학교 정문$"
+      },
+      "en": {
+        "n": "1980 entrance name tag",
+        "d": "A name tag from the first entrance ceremony. That year, 160 students each entered mechanical and electronics.",
+        "h": "The gate students first came through to the new campus"
+      },
+      "h": "새 캠퍼스로 처음 들어선 문"
+    },
+    {
+      "id": "drone",
+      "icon": "🛸",
+      "n": "캡스톤 드론",
+      "d": "엔지니어링 페어에 나왔던 작은 드론. 아직 프로펠러가 따뜻하다.",
+      "at": {
+        "near": "^금오공대 체육관$"
+      },
+      "en": {
+        "n": "Capstone drone",
+        "d": "A little drone from the Engineering Fair. Its propellers are still warm.",
+        "h": "The big indoor arena where design projects go on show"
+      },
+      "h": "작품 전시가 열리는 큰 실내 경기장"
+    },
+    {
+      "id": "movebox",
+      "icon": "📦",
+      "n": "이삿짐 상자",
+      "d": "'신평동에서'라고 적힌 오래된 상자. 2005년 이사 때 하나가 덜 풀렸나 보다.",
+      "at": {
+        "near": "^벤처창업관$"
+      },
+      "en": {
+        "n": "Moving box",
+        "d": "An old box marked 'from Sinpyeong'. Looks like one never got unpacked after the 2005 move.",
+        "h": "Beside the building for would-be founders"
+      },
+      "h": "창업 꿈꾸는 사람들의 건물 곁"
+    },
+    {
+      "id": "stage",
+      "icon": "🎤",
+      "n": "야외음악당 마이크",
+      "d": "대동제 무대에서 쓰던 마이크. 아직 노래 한 소절이 남아 있을 것 같다.",
+      "at": {
+        "near": "야외음악당"
+      },
+      "en": {
+        "n": "Music hall microphone",
+        "d": "A mic from the festival stage. It feels like a verse is still left in it.",
+        "h": "The concert stage whose roof is the sky"
+      },
+      "h": "하늘이 지붕인 공연장"
+    },
+    {
+      "id": "wind-sign-card",
+      "icon": "📋",
+      "n": "모형 비교 기록 카드",
+      "d": "가상의 안내판 모형 A와 B의 반복 시험을 기록한 수집 카드. 실제 시설의 시험 성적서가 아니다.",
+      "at": {
+        "near": "^공동실험실습관$"
+      },
+      "h": "공동실험실습관 건물 밖에서 찾아보세요.",
+      "en": {
+        "n": "Model comparison record card",
+        "d": "A collectible record of repeated fictional sign-model tests. It is not a real facility test report.",
+        "h": "Look outside the Joint Laboratory Building."
+      }
+    },
+    {
+      "id": "chip-story-card",
+      "icon": "💳",
+      "n": "손바닥 반도체 전시 카드",
+      "d": "소재, 장비, 회로를 그림 세 장으로 설명한 가상의 전시 기념 카드.",
+      "at": {
+        "near": "^금오공과대학교 디지털관$"
+      },
+      "h": "디지털관 바깥에서 반짝이는 카드를 찾아보자.",
+      "en": {
+        "n": "Pocket Chip Exhibit Card",
+        "d": "A fictional exhibit souvenir with three illustrations of materials, equipment and circuits.",
+        "h": "Look for a shining card outside Digital Hall."
+      }
     }
-   },
-   "en": {
-    "n": "From Sinpyeong to Yangho",
-    "intro": "The school opened in Sinpyeong, Gumi, in 1980 and finished moving to the Yangho hillside in early 2005. The new campus is about nine times bigger. Follow the buildings that went up one by one after the move."
-   }
-  },
-  {
-   "id": "festival",
-   "icon": "🎪",
-   "n": "대동제부터 엔지니어링 페어까지",
-   "intro": "5월 개교기념일 무렵엔 금오대동제가, 10월엔 금오공학제가 열린다. 늦가을엔 한 해 동안 만든 작품을 펼쳐 놓는 엔지니어링 페어가 있다. 1년 행사 달력을 걸어서 넘겨 보자.",
-   "xp": 75,
-   "steps": [
+  ],
+  "folks": [
     {
-     "at": {
-      "near": "^학생회관$"
-     },
-     "n": "학생회관",
-     "t": "행사 준비는 늘 여기서 시작된다. 부스 배치도를 들고 뛰어다니는 사람이 보이면 축제가 가깝다는 뜻이다.",
-     "en": {
-      "n": "Student Union",
-      "t": "Event prep always starts here. When you see someone running around with a booth map, the festival is close."
-     }
+      "id": "pondcommuter",
+      "icon": "🪶",
+      "n": "금오지 등굣길 새내기",
+      "role": "연못 물빛을 보고 언덕을 오르는 1학년",
+      "at": {
+        "area": "^금오지$",
+        "spot": "pond"
+      },
+      "trail": "goldcrow",
+      "find": "feather",
+      "lines": [
+        "등굣길에 금오지 물빛 한 번 보고 언덕 오르는 게 제 하루 시작이에요.",
+        "학교 이름 금오가 금빛 까마귀래요. 구미 금오산이랑 같은 글자고요.",
+        "아까 금빛 깃털 같은 걸 봤는데, 진짜 까마귀 건지는 모르겠어요."
+      ],
+      "en": {
+        "n": "Pond-side commuter freshman",
+        "role": "A first-year who glances at the pond before climbing the hill",
+        "lines": [
+          "My day starts with one look at Geumoji before I climb the hill.",
+          "The school name Geumo means golden crow. Same characters as Geumosan in Gumi.",
+          "I saw something like a golden feather earlier. Not sure it's really a crow's."
+        ],
+        "after": [
+          "Saw the emblem too? Something about the square joined to the circle settles my mind.",
+          "Come in autumn. When the trees around Geumoji turn, you forget you're even climbing a hill."
+        ]
+      },
+      "after": [
+        "상징 마크까지 봤어요? 네모랑 동그라미가 붙은 걸 보면 이상하게 마음이 정리돼요.",
+        "가을에 와 보세요. 금오지 둘레가 물들면 언덕 오르는 것도 잊어버려요."
+      ]
     },
     {
-     "at": {
-      "near": "야외음악당"
-     },
-     "n": "야외음악당",
-     "t": "5월 22일 개교기념일 무렵 금오대동제의 무대가 서는 곳. 해가 지면 계단 객석이 노래 소리로 꽉 찬다.",
-     "en": {
-      "n": "Open Air Music Hall",
-      "t": "Around Founding Day on May 22, the Geumo festival stage goes up here. After sunset the stepped seats fill with singing."
-     }
+      "id": "robotteam",
+      "icon": "🤖",
+      "n": "로봇 대회 준비생",
+      "role": "금오공학제 로봇 대회를 준비하는 2학년",
+      "at": {
+        "near": "^금오공과대학교 테크노관$"
+      },
+      "trail": "festival",
+      "find": "robotpart",
+      "lines": [
+        "10월 금오공학제엔 전국 로봇 대회가 열려. 동네 초중고 학생들도 구경 와.",
+        "로봇이 넘어져도 박수가 제일 큰 날이야. 그래서 넘어지는 게 덜 무서워.",
+        "근데 우리 로봇 바퀴 하나가 없어졌어. 어디서 보면 꼭 알려 줘.",
+        "축제 달력이 궁금하면 학생회관부터 한 바퀴 돌아 봐."
+      ],
+      "en": {
+        "n": "Robot contest team member",
+        "role": "A sophomore preparing for the Kumoh Engineering Festival robot contest",
+        "lines": [
+          "In October, the Kumoh Engineering Festival hosts a national robot contest. Local kids come to watch.",
+          "Even when a robot falls, that's when the applause is loudest. So falling feels less scary.",
+          "But one of our robot's wheels went missing. Tell me if you see it.",
+          "If you're curious about the event calendar, start a loop from the Student Center."
+        ],
+        "after": [
+          "You went all the way to the gym? On festival days it's packed with robot and drone noise.",
+          "Come back in October. Whether our robot falls or not, you clap the loudest."
+        ]
+      },
+      "after": [
+        "체육관까지 다 돌았어? 축제 날엔 거기가 로봇이랑 드론 소리로 꽉 차.",
+        "10월에 다시 와. 우리 로봇이 넘어지든 말든 박수는 네가 제일 크게 쳐 줘."
+      ]
     },
     {
-     "at": {
-      "area": "^금오공대 대운동장$",
-      "spot": "field"
-     },
-     "n": "대운동장",
-     "t": "대동제 때는 지역 주민과 함께 뛰는 마라톤도 열린다. 과제에 쫓기던 다리로 동네 분들과 나란히 달려 보는 날이다.",
-     "en": {
-      "n": "Main Field",
-      "t": "During the festival there's even a marathon run with local residents. A day to run side by side with neighbors on legs usually busy chasing deadlines."
-     }
+      "id": "droneteam",
+      "icon": "🛸",
+      "n": "엔지니어링 페어 드론 팀",
+      "role": "한 해 동안 만든 드론을 시연한 4학년",
+      "at": {
+        "near": "^금오공대 체육관$"
+      },
+      "find": "drone",
+      "lines": [
+        "2009년부터 해마다 엔지니어링 페어가 이 체육관을 채워요.",
+        "올해 11월엔 설계 작품 111점이 나왔어요. 저희 팀 드론도 그중 하나였고요.",
+        "시연 끝나고 작은 드론 하나가 어디로 날아갔는지 모르겠어요. 프로펠러가 따뜻한 거 보이면 그거예요."
+      ],
+      "en": {
+        "n": "Engineering Fair drone team",
+        "role": "A senior who demoed the drone their team built all year",
+        "lines": [
+          "Since 2009, the Engineering Fair has filled this gym every year.",
+          "This November, 111 design projects were shown. Our team's drone was one of them.",
+          "After the demo, a little drone flew off somewhere. If you find one with warm propellers, that's ours."
+        ]
+      }
     },
     {
-     "at": {
-      "near": "^금오공과대학교 테크노관$"
-     },
-     "n": "테크노관",
-     "t": "10월 금오공학제에는 전국 로봇 대회가 열리고 동네 초중고 학생도 구경을 온다. 로봇이 넘어져도 박수가 제일 큰 날이다.",
-     "en": {
-      "n": "Techno Hall",
-      "t": "At the October Geumo Engineering Festival there's a national robot contest, and local schoolkids come to watch. Even when a robot falls over, it gets the loudest applause."
-     }
+      "id": "sinpyeongalum",
+      "icon": "🏫",
+      "n": "신평동 시절 동문",
+      "role": "옛 캠퍼스를 다녔던 졸업생, 정문을 지나는 길",
+      "at": {
+        "near": "^금오공과대학교 정문$",
+        "spot": "gate"
+      },
+      "trail": "moving",
+      "find": "nametag",
+      "lines": [
+        "나는 신평동 캠퍼스 시절에 다녔지. 여기는 그때보다 아홉 배쯤 넓다더군.",
+        "2005년 새 학기부터 학생들이 이 문으로 들어왔다니, 첫날엔 다들 길을 한 번씩 잃었겠어.",
+        "1980년 첫 입학식엔 기계과, 전자과에 160명씩이었어. 그때 명찰 하나가 이 근처에 떨어져 있다던데.",
+        "이사 뒤로 하나씩 늘어난 건물들, 정문에서부터 걸어 보게."
+      ],
+      "en": {
+        "n": "Sinpyeong-era alum",
+        "role": "A graduate of the old campus, passing by the main gate",
+        "lines": [
+          "I studied at the old Sinpyeong-dong campus. I hear this one is about nine times bigger.",
+          "Students first came through this gate in spring 2005. Everyone must have gotten lost once on day one.",
+          "At the first entrance ceremony in 1980, mechanical and electronic engineering took 160 each. Someone says a name tag from then is lying around here.",
+          "Walk from the main gate past the buildings that sprang up after the move."
+        ],
+        "after": [
+          "Reaching the international hall means you crossed the whole new campus. At the old one you'd have looped it several times by now.",
+          "Back in Sinpyeong it was a small yard where you saw every friend's face. I'm glad it grew, and a little wistful."
+        ]
+      },
+      "after": [
+        "국제교육관까지 왔으면 새 캠퍼스 끝까지 온 거네. 옛 캠퍼스였으면 벌써 몇 번 돌았을 거리야.",
+        "신평동 시절엔 친구들 얼굴이 다 보이는 좁은 교정이었지. 넓어진 게 반갑고도 조금 아쉬워."
+      ]
     },
     {
-     "at": {
-      "near": "^금오공대 체육관$"
-     },
-     "n": "체육관",
-     "t": "2009년부터 해마다 열리는 엔지니어링 페어가 이 체육관을 채운다. 2026년 11월엔 한 해 동안 만든 설계 작품 111점이 드론과 회로를 앞세우고 나왔다.",
-     "en": {
-      "n": "Gymnasium",
-      "t": "Since 2009, the yearly Engineering Fair fills this gym. In November 2026, 111 design projects from the past year came out, drones and circuits leading the way."
-     }
+      "id": "marathonneighbor",
+      "icon": "🏃",
+      "n": "대동제 마라톤 주민",
+      "role": "해마다 학생들과 같이 달리는 동네 주민",
+      "at": {
+        "area": "^금오공대 대운동장$",
+        "spot": "field"
+      },
+      "find": "bib",
+      "lines": [
+        "동네 사는 사람이에요. 대동제 때 학생들이랑 같이 마라톤을 뛰어요.",
+        "과제에 쫓기던 다리들이 생각보다 빨라서 해마다 놀라요.",
+        "완주 도장 찍힌 번호표가 하나 떨어져 있던데, 주인이 아쉬워하겠네요."
+      ],
+      "en": {
+        "n": "Festival marathon neighbor",
+        "role": "A local who runs with students every year",
+        "lines": [
+          "I live nearby. During the spring festival I run the marathon with the students.",
+          "Legs that were chasing deadlines turn out faster than I expect, every single year.",
+          "I saw a race bib with a finisher's stamp on the ground. Its owner must miss it."
+        ]
+      }
+    },
+    {
+      "id": "wind-sign-student",
+      "icon": "🎐",
+      "n": "안내판 설계팀 학생",
+      "role": "창작 인물, 읽기 쉬운 안내판을 만드는 캡스톤 팀원",
+      "at": {
+        "near": "^학생회관$"
+      },
+      "trail": "wind-sign",
+      "lines": [
+        "처음 오는 사람에게 약어만 적힌 표지판은 수수께끼 같겠죠?",
+        "큰 글씨와 그림을 같이 넣고, 가상 바람 시험도 비교해 보려고 해요.",
+        "학교 안의 네 장소를 걸으면서 모형 설계 기록을 완성해 볼래요?"
+      ],
+      "after": [
+        "반복해서 확인하고 기록을 남겨 줘서 고마워요. 다음 팀도 비교를 이어갈 수 있겠어요.",
+        "누구든 길을 쉽게 찾을 수 있도록 만드는 게 우리 창작 프로젝트의 목표예요."
+      ],
+      "en": {
+        "n": "Sign design team student",
+        "role": "Fictional character on a capstone team designing readable signs",
+        "lines": [
+          "A sign full of abbreviations must feel like a riddle to first-time visitors, right?",
+          "We're adding large text and pictograms and comparing simulated wind tests.",
+          "Want to walk to four campus locations and finish the model's design record?"
+        ],
+        "after": [
+          "Thanks for repeating the comparison and keeping records. The next team can build on them.",
+          "Our fictional project's goal is to help everyone find their way."
+        ]
+      }
+    },
+    {
+      "id": "wind-sign-reviewer",
+      "icon": "📋",
+      "n": "모형 기록 도우미",
+      "role": "창작 인물, 시험 기록을 정리하는 학생",
+      "at": {
+        "near": "^공동실험실습관$"
+      },
+      "find": "wind-sign-card",
+      "lines": [
+        "한 번 측정한 결과보다 반복한 기록이 더 도움이 돼요.",
+        "게임 속 비교 기록 카드가 이 건물 밖 어딘가에 있어요.",
+        "실제 실험실에 들어갈 필요는 없어요. 산책하면서 찾아보세요."
+      ],
+      "en": {
+        "n": "Model record helper",
+        "role": "Fictional student organizing test notes",
+        "lines": [
+          "Repeated measurements are more useful than just one result.",
+          "The in-game comparison card is somewhere outside this building.",
+          "No need to enter a real lab. Look for it while exploring."
+        ]
+      }
+    },
+    {
+      "id": "chip-story-curator",
+      "icon": "🔬",
+      "n": "모형 칩 전시팀원",
+      "role": "한 장으로 어려운 기술을 설명하고 싶은 창작 학생 NPC",
+      "at": {
+        "near": "^금오공과대학교 테크노관$"
+      },
+      "trail": "chip-story",
+      "find": "chip-story-card",
+      "lines": [
+        "칩은 작은데 설명은 왜 이렇게 길까요?",
+        "금오공대의 반도체 교육에는 소재, 부품, 장비와 회로시스템 분야가 있어요.",
+        "오늘은 가상 전시 준비만 해요. 실험실 문은 열지 않아도 됩니다."
+      ],
+      "after": [
+        "설명이 짧아졌네요. 이제 모형 칩보다 안내문이 더 무거울 일은 없겠어요.",
+        "모르는 사람에게 설명해 보니 저도 더 잘 이해하게 됐어요."
+      ],
+      "en": {
+        "n": "Model Chip Exhibit Volunteer",
+        "role": "A fictional student NPC trying to explain complex technology on one card",
+        "lines": [
+          "Why is the chip so tiny but the explanation so long?",
+          "Kumoh's semiconductor education covers materials, components, equipment and circuit systems.",
+          "Today we're only preparing a fictional exhibit. No lab doors need opening."
+        ],
+        "after": [
+          "The explanation is shorter now. The sign won't outweigh the model chip anymore.",
+          "Explaining it to a newcomer helped me understand it better, too."
+        ]
+      }
     }
-   ],
-   "quiz": {
-    "q": "금오공학제 때 열리는 전국 대회는 무엇일까요?",
-    "o": [
-     "로봇 대회",
-     "바둑 대회",
-     "요리 대회"
-    ],
-    "a": 0,
-    "en": {
-     "q": "What national contest is held during the Geumo Engineering Festival?",
-     "o": [
-      "A robot contest",
-      "A baduk contest",
-      "A cooking contest"
-     ]
-    }
-   },
-   "en": {
-    "n": "From Spring Festival to Engineering Fair",
-    "intro": "Around Founding Day in May comes the Geumo Daedongje festival, in October the Geumo Engineering Festival, and in late autumn the Engineering Fair showing off a year of student builds. Flip through the year's calendar on foot."
-   }
-  },
-  {
-   "id": "goldcrow",
-   "icon": "✨",
-   "n": "금빛 까마귀 산책",
-   "intro": "학교 이름 금오는 한자로 金烏, 금빛 까마귀다. 구미의 금오산과 같은 글자를 쓴다. 바람과 물이 있는 곳을 따라 머리를 식히며 걸어 보자.",
-   "xp": 70,
-   "steps": [
+  ],
+  "clubs": [
+    null,
+    null,
+    null,
+    null,
     {
-     "at": {
-      "area": "^금오지$",
-      "spot": "pond"
-     },
-     "n": "금오지",
-     "t": "정문 바로 옆 연못. 등굣길에 물빛을 한 번 보고 언덕을 오르는 게 하루의 시작이다. 학교 이름을 한 글자도 안 바꾸고 붙인 연못이다.",
-     "en": {
-      "n": "Geumoji Pond",
-      "t": "The pond right by the main gate. A glance at the water before climbing the hill is how the day begins. It carries the school's name without changing a letter."
-     }
+      "n": "자작자동차 동아리 Auto-Mania",
+      "d": "직접 설계한 차를 깎고 용접해 대학생 자작자동차대회에 나간다. 천막 옆에 바퀴 하나가 서 있다.",
+      "en": {
+        "n": "Auto-Mania student car club",
+        "d": "They design, machine and weld their own car for the national student formula contest. A spare wheel leans against the tent."
+      }
     },
-    {
-     "at": {
-      "area": "^분수대 광장$",
-      "spot": "park"
-     },
-     "n": "분수대 광장",
-     "t": "강의동 사이 광장. 여기서 보자고 하면 길 잃을 일이 없어서 약속 장소 1순위다.",
-     "en": {
-      "n": "Fountain Plaza",
-      "t": "The plaza between lecture halls. Say meet me here and nobody gets lost, so it's everyone's go-to meeting spot."
-     }
-    },
-    {
-     "at": {
-      "near": "^풍동실험장$",
-      "spot": "wind"
-     },
-     "n": "풍동실험장",
-     "t": "바람을 일부러 만들어 날개와 차체를 시험하는 곳. 다른 학교 산책길엔 꽃이 있다면 여기엔 바람 시험장이 있다.",
-     "en": {
-      "n": "Wind Tunnel Lab",
-      "t": "A place that makes wind on purpose to test wings and car bodies. Other campuses have flower beds on their walking paths. This one has a wind tunnel."
-     }
-    },
-    {
-     "at": {
-      "near": "^본관$"
-     },
-     "n": "상징 마크",
-     "t": "본관 앞 깃발의 학교 마크는 금오의 ㄱ과 ㅇ을 합친 모양이다. 네모는 물질의 가치, 동그라미는 정신의 가치를 뜻한다고 한다.",
-     "en": {
-      "n": "School emblem",
-      "t": "The emblem on the flags by the Main Building merges the Korean letters for G and O from Geumo. The square stands for material value, the circle for the value of the mind."
-     }
-    }
-   ],
-   "quiz": {
-    "q": "학교 이름 금오(金烏)는 무슨 뜻일까요?",
-    "o": [
-     "금빛 거북",
-     "금빛 까마귀",
-     "금으로 된 산"
-    ],
-    "a": 1,
-    "en": {
-     "q": "What does the school name Geumo (金烏) mean?",
-     "o": [
-      "Golden turtle",
-      "Golden crow",
-      "Mountain of gold"
-     ]
-    }
-   },
-   "en": {
-    "n": "Golden Crow Walk",
-    "intro": "Geumo, the school's name, is written 金烏 in Chinese characters: golden crow, the same as Geumosan mountain in Gumi. Clear your head along the places with wind and water."
-   }
-  },
-  {
-   "id": "wind-sign",
-   "icon": "🎐",
-   "n": "바람을 읽는 안내판",
-   "intro": "창작 캡스톤 이야기: 구미 양호캠퍼스를 처음 걷는 사람도 쉽게 길을 찾도록, 바람에 흔들리는 작은 안내판 모형을 개선하는 팀을 도와주세요. 모든 실험은 게임 속 가상 모형과 자료로 진행해요.",
-   "xp": 85,
-   "steps": [
-    {
-     "at": {
-      "near": "^학생회관$"
-     },
-     "n": "학생회관",
-     "t": "팀의 종이 안내판에는 작은 글씨와 낯선 약어가 가득하다. 방문객이 읽기 쉬운 큰 글씨, 방향 화살표, 그림을 함께 넣기로 한다. 이제 가상의 바람 시험 결과를 확인하자.",
-     "en": {
-      "n": "Student Union",
-      "t": "The team's paper sign is crowded with tiny text and unfamiliar abbreviations. You decide to add large lettering, directional arrows and pictograms. Next, check the simulated wind-test results."
-     }
-    },
-    {
-     "at": {
-      "near": "^풍동실험장$"
-     },
-     "n": "풍동실험장",
-     "t": "실제 학교에는 건축물의 바람 영향을 연구하는 풍동실험 시설이 있다. 이 창작 과제에서는 실험실에 들어가지 않고 가상 모형 A와 B의 기록을 받는다. 같은 바람에서 A는 8칸, B는 3칸 흔들렸다. B가 덜 흔들렸지만 한 번의 결과만으로 결론 내리지 않기로 한다.",
-     "en": {
-      "n": "Wind tunnel laboratory",
-      "t": "The university has wind-tunnel facilities for studying wind effects on buildings. In this fictional project you receive simulated results for models A and B without entering the lab. In the same wind, A swayed eight units and B three. B swayed less, but the team agrees not to rely on a single result."
-     }
-    },
-    {
-     "at": {
-      "near": "^공동실험실습관$"
-     },
-     "n": "공동실험실습관",
-     "t": "가상의 반복 시험에서도 B의 흔들림이 더 작았다. 팀은 읽기 편한지와 흔들림을 별도로 기록한다. 실제 시설을 설치하거나 평가하는 과제가 아니라 작은 모형을 비교하는 연습이다.",
-     "en": {
-      "n": "Joint Laboratory Building",
-      "t": "In repeated simulated trials, B still swayed less. The team records legibility and sway separately. This is an exercise comparing small models, not an assessment or installation of real facilities."
-     }
-    },
-    {
-     "at": {
-      "near": "^산학협력관$"
-     },
-     "n": "산학협력관",
-     "t": "창작 발표회에서 안내판 모형과 비교 기록을 소개한다. 관람객에게 그림과 글씨가 함께 있는 이유를 설명하고, 다음 팀이 같은 시험을 반복할 수 있도록 기록을 남긴다.",
-     "en": {
-      "n": "Industry-Academic Cooperation Building",
-      "t": "At the fictional showcase, present the sign models and comparison records. Explain why symbols and text appear together, and leave notes so the next team can repeat the same test."
-     }
-    }
-   ],
-   "quiz": {
-    "q": "가상의 모형 비교에서 더 믿을 만한 결과를 얻는 방법은?",
-    "o": [
-     "색이 마음에 드는 모형을 고른다",
-     "같은 조건에서 반복하고 결과를 기록한다",
-     "한 번의 결과만 남긴다"
-    ],
-    "a": 1,
-    "en": {
-     "q": "How can we make the fictional model comparison more reliable?",
-     "o": [
-      "Choose the model with your favorite color",
-      "Repeat under the same conditions and record the results",
-      "Keep only the result of one trial"
-     ]
-    }
-   },
-   "en": {
-    "n": "A sign that reads the wind",
-    "intro": "Fictional capstone story: help a team improve a small sign model that sways in the wind, so first-time visitors can find their way around the Yangho campus. All experiments use fictional models and simulated data."
-   }
-  }
- ],
- "finds": [
-  {
-   "id": "feather",
-   "icon": "🪶",
-   "n": "금빛 까마귀 깃털",
-   "d": "학교 이름 금오, 금빛 까마귀가 떨어뜨리고 간 깃털 하나.",
-   "at": {
-    "area": "^금오지$"
-   },
-   "en": {
-    "n": "Golden crow feather",
-    "d": "A feather dropped by the golden crow the school is named after.",
-    "h": "By the pond that shimmers on the walk to class"
-   },
-   "h": "등굣길에 물빛 반짝이는 못가"
-  },
-  {
-   "id": "bluepaint",
-   "icon": "🎨",
-   "n": "금오청색 물감",
-   "d": "학교 색 금오청색. 첨단 기술과 믿음, 젊음을 담았다고 한다.",
-   "at": {
-    "near": "^본관$"
-   },
-   "en": {
-    "n": "Geumo Blue paint",
-    "d": "The school color, Geumo Blue, said to carry high tech, trust and youth.",
-    "h": "The main building that flies the school color first"
-   },
-   "h": "학교 색을 가장 먼저 내건 본부 건물"
-  },
-  {
-   "id": "badge",
-   "icon": "🔷",
-   "n": "ㄱㅇ 배지",
-   "d": "ㄱ과 ㅇ을 합친 학교 마크 배지. 네모와 동그라미가 하나로 붙어 있다.",
-   "at": {
-    "area": "^분수대 광장$"
-   },
-   "en": {
-    "n": "G-O badge",
-    "d": "A badge of the school mark joining G and O, a square and a circle in one.",
-    "h": "In the middle of the plaza where water shoots up"
-   },
-   "h": "물줄기 솟는 광장 한가운데"
-  },
-  {
-   "id": "calc",
-   "icon": "🧮",
-   "n": "공학 계산기",
-   "d": "시험 기간엔 배터리가 체력이다. 하나 더 챙겨 두자.",
-   "at": {
-    "near": "도서관$"
-   },
-   "en": {
-    "n": "Engineering calculator",
-    "d": "During exams its battery is your stamina. Keep a spare.",
-    "h": "The place whose lights stay on the night before exams"
-   },
-   "h": "시험 전날 불이 꺼지지 않는 곳"
-  },
-  {
-   "id": "robotpart",
-   "icon": "🤖",
-   "n": "로봇 대회 부품",
-   "d": "금오공학제 로봇 대회에서 떨어져 나온 바퀴 하나. 주인을 찾고 있다.",
-   "at": {
-    "near": "^금오공과대학교 테크노관$"
-   },
-   "en": {
-    "n": "Robot contest part",
-    "d": "A wheel that came off at the Engineering Festival robot contest. It's looking for its owner.",
-    "h": "Near the building named for technology"
-   },
-   "h": "기술 이름을 단 건물 근처"
-  },
-  {
-   "id": "bib",
-   "icon": "🏃",
-   "n": "대동제 마라톤 번호표",
-   "d": "주민과 같이 뛰는 대동제 마라톤 번호표. 완주 도장이 찍혀 있다.",
-   "at": {
-    "area": "^금오공대 대운동장$"
-   },
-   "en": {
-    "n": "Festival marathon bib",
-    "d": "A bib from the festival marathon run with neighbors, stamped finished.",
-    "h": "On the track where students run with neighbors"
-   },
-   "h": "주민과 함께 뛰는 트랙 위"
-  },
-  {
-   "id": "pinwheel",
-   "icon": "🌀",
-   "n": "풍동 바람개비",
-   "d": "풍동실험장 앞에서 혼자 신나게 돌고 있다.",
-   "at": {
-    "near": "^풍동실험장$"
-   },
-   "en": {
-    "n": "Wind tunnel pinwheel",
-    "d": "Spinning away happily by itself outside the wind tunnel.",
-    "h": "In front of the lab that makes its own wind"
-   },
-   "h": "인공 바람을 일으키는 실험장 앞"
-  },
-  {
-   "id": "nametag",
-   "icon": "🏷️",
-   "n": "1980 입학식 명찰",
-   "d": "첫 입학식 날의 명찰. 그해 신입생은 기계과와 전자과에 160명씩이었다.",
-   "at": {
-    "near": "^금오공과대학교 정문$"
-   },
-   "en": {
-    "n": "1980 entrance name tag",
-    "d": "A name tag from the first entrance ceremony. That year, 160 students each entered mechanical and electronics.",
-    "h": "The gate students first came through to the new campus"
-   },
-   "h": "새 캠퍼스로 처음 들어선 문"
-  },
-  {
-   "id": "drone",
-   "icon": "🛸",
-   "n": "캡스톤 드론",
-   "d": "엔지니어링 페어에 나왔던 작은 드론. 아직 프로펠러가 따뜻하다.",
-   "at": {
-    "near": "^금오공대 체육관$"
-   },
-   "en": {
-    "n": "Capstone drone",
-    "d": "A little drone from the Engineering Fair. Its propellers are still warm.",
-    "h": "The big indoor arena where design projects go on show"
-   },
-   "h": "작품 전시가 열리는 큰 실내 경기장"
-  },
-  {
-   "id": "movebox",
-   "icon": "📦",
-   "n": "이삿짐 상자",
-   "d": "'신평동에서'라고 적힌 오래된 상자. 2005년 이사 때 하나가 덜 풀렸나 보다.",
-   "at": {
-    "near": "^벤처창업관$"
-   },
-   "en": {
-    "n": "Moving box",
-    "d": "An old box marked 'from Sinpyeong'. Looks like one never got unpacked after the 2005 move.",
-    "h": "Beside the building for would-be founders"
-   },
-   "h": "창업 꿈꾸는 사람들의 건물 곁"
-  },
-  {
-   "id": "stage",
-   "icon": "🎤",
-   "n": "야외음악당 마이크",
-   "d": "대동제 무대에서 쓰던 마이크. 아직 노래 한 소절이 남아 있을 것 같다.",
-   "at": {
-    "near": "야외음악당"
-   },
-   "en": {
-    "n": "Music hall microphone",
-    "d": "A mic from the festival stage. It feels like a verse is still left in it.",
-    "h": "The concert stage whose roof is the sky"
-   },
-   "h": "하늘이 지붕인 공연장"
-  },
-  {
-   "id": "wind-sign-card",
-   "icon": "📋",
-   "n": "모형 비교 기록 카드",
-   "d": "가상의 안내판 모형 A와 B의 반복 시험을 기록한 수집 카드. 실제 시설의 시험 성적서가 아니다.",
-   "at": {
-    "near": "^공동실험실습관$"
-   },
-   "h": "공동실험실습관 건물 밖에서 찾아보세요.",
-   "en": {
-    "n": "Model comparison record card",
-    "d": "A collectible record of repeated fictional sign-model tests. It is not a real facility test report.",
-    "h": "Look outside the Joint Laboratory Building."
-   }
-  }
- ],
- "folks": [
-  {
-   "id": "pondcommuter",
-   "icon": "🪶",
-   "n": "금오지 등굣길 새내기",
-   "role": "연못 물빛을 보고 언덕을 오르는 1학년",
-   "at": {
-    "area": "^금오지$",
-    "spot": "pond"
-   },
-   "trail": "goldcrow",
-   "find": "feather",
-   "lines": [
-    "등굣길에 금오지 물빛 한 번 보고 언덕 오르는 게 제 하루 시작이에요.",
-    "학교 이름 금오가 금빛 까마귀래요. 구미 금오산이랑 같은 글자고요.",
-    "아까 금빛 깃털 같은 걸 봤는데, 진짜 까마귀 건지는 모르겠어요."
-   ],
-   "en": {
-    "n": "Pond-side commuter freshman",
-    "role": "A first-year who glances at the pond before climbing the hill",
-    "lines": [
-     "My day starts with one look at Geumoji before I climb the hill.",
-     "The school name Geumo means golden crow. Same characters as Geumosan in Gumi.",
-     "I saw something like a golden feather earlier. Not sure it's really a crow's."
-    ],
-    "after": [
-     "Saw the emblem too? Something about the square joined to the circle settles my mind.",
-     "Come in autumn. When the trees around Geumoji turn, you forget you're even climbing a hill."
-    ]
-   },
-   "after": [
-    "상징 마크까지 봤어요? 네모랑 동그라미가 붙은 걸 보면 이상하게 마음이 정리돼요.",
-    "가을에 와 보세요. 금오지 둘레가 물들면 언덕 오르는 것도 잊어버려요."
-   ]
-  },
-  {
-   "id": "robotteam",
-   "icon": "🤖",
-   "n": "로봇 대회 준비생",
-   "role": "금오공학제 로봇 대회를 준비하는 2학년",
-   "at": {
-    "near": "^금오공과대학교 테크노관$"
-   },
-   "trail": "festival",
-   "find": "robotpart",
-   "lines": [
-    "10월 금오공학제엔 전국 로봇 대회가 열려. 동네 초중고 학생들도 구경 와.",
-    "로봇이 넘어져도 박수가 제일 큰 날이야. 그래서 넘어지는 게 덜 무서워.",
-    "근데 우리 로봇 바퀴 하나가 없어졌어. 어디서 보면 꼭 알려 줘.",
-    "축제 달력이 궁금하면 학생회관부터 한 바퀴 돌아 봐."
-   ],
-   "en": {
-    "n": "Robot contest team member",
-    "role": "A sophomore preparing for the Kumoh Engineering Festival robot contest",
-    "lines": [
-     "In October, the Kumoh Engineering Festival hosts a national robot contest. Local kids come to watch.",
-     "Even when a robot falls, that's when the applause is loudest. So falling feels less scary.",
-     "But one of our robot's wheels went missing. Tell me if you see it.",
-     "If you're curious about the event calendar, start a loop from the Student Center."
-    ],
-    "after": [
-     "You went all the way to the gym? On festival days it's packed with robot and drone noise.",
-     "Come back in October. Whether our robot falls or not, you clap the loudest."
-    ]
-   },
-   "after": [
-    "체육관까지 다 돌았어? 축제 날엔 거기가 로봇이랑 드론 소리로 꽉 차.",
-    "10월에 다시 와. 우리 로봇이 넘어지든 말든 박수는 네가 제일 크게 쳐 줘."
-   ]
-  },
-  {
-   "id": "droneteam",
-   "icon": "🛸",
-   "n": "엔지니어링 페어 드론 팀",
-   "role": "한 해 동안 만든 드론을 시연한 4학년",
-   "at": {
-    "near": "^금오공대 체육관$"
-   },
-   "find": "drone",
-   "lines": [
-    "2009년부터 해마다 엔지니어링 페어가 이 체육관을 채워요.",
-    "올해 11월엔 설계 작품 111점이 나왔어요. 저희 팀 드론도 그중 하나였고요.",
-    "시연 끝나고 작은 드론 하나가 어디로 날아갔는지 모르겠어요. 프로펠러가 따뜻한 거 보이면 그거예요."
-   ],
-   "en": {
-    "n": "Engineering Fair drone team",
-    "role": "A senior who demoed the drone their team built all year",
-    "lines": [
-     "Since 2009, the Engineering Fair has filled this gym every year.",
-     "This November, 111 design projects were shown. Our team's drone was one of them.",
-     "After the demo, a little drone flew off somewhere. If you find one with warm propellers, that's ours."
-    ]
-   }
-  },
-  {
-   "id": "sinpyeongalum",
-   "icon": "🏫",
-   "n": "신평동 시절 동문",
-   "role": "옛 캠퍼스를 다녔던 졸업생, 정문을 지나는 길",
-   "at": {
-    "near": "^금오공과대학교 정문$",
-    "spot": "gate"
-   },
-   "trail": "moving",
-   "find": "nametag",
-   "lines": [
-    "나는 신평동 캠퍼스 시절에 다녔지. 여기는 그때보다 아홉 배쯤 넓다더군.",
-    "2005년 새 학기부터 학생들이 이 문으로 들어왔다니, 첫날엔 다들 길을 한 번씩 잃었겠어.",
-    "1980년 첫 입학식엔 기계과, 전자과에 160명씩이었어. 그때 명찰 하나가 이 근처에 떨어져 있다던데.",
-    "이사 뒤로 하나씩 늘어난 건물들, 정문에서부터 걸어 보게."
-   ],
-   "en": {
-    "n": "Sinpyeong-era alum",
-    "role": "A graduate of the old campus, passing by the main gate",
-    "lines": [
-     "I studied at the old Sinpyeong-dong campus. I hear this one is about nine times bigger.",
-     "Students first came through this gate in spring 2005. Everyone must have gotten lost once on day one.",
-     "At the first entrance ceremony in 1980, mechanical and electronic engineering took 160 each. Someone says a name tag from then is lying around here.",
-     "Walk from the main gate past the buildings that sprang up after the move."
-    ],
-    "after": [
-     "Reaching the international hall means you crossed the whole new campus. At the old one you'd have looped it several times by now.",
-     "Back in Sinpyeong it was a small yard where you saw every friend's face. I'm glad it grew, and a little wistful."
-    ]
-   },
-   "after": [
-    "국제교육관까지 왔으면 새 캠퍼스 끝까지 온 거네. 옛 캠퍼스였으면 벌써 몇 번 돌았을 거리야.",
-    "신평동 시절엔 친구들 얼굴이 다 보이는 좁은 교정이었지. 넓어진 게 반갑고도 조금 아쉬워."
-   ]
-  },
-  {
-   "id": "marathonneighbor",
-   "icon": "🏃",
-   "n": "대동제 마라톤 주민",
-   "role": "해마다 학생들과 같이 달리는 동네 주민",
-   "at": {
-    "area": "^금오공대 대운동장$",
-    "spot": "field"
-   },
-   "find": "bib",
-   "lines": [
-    "동네 사는 사람이에요. 대동제 때 학생들이랑 같이 마라톤을 뛰어요.",
-    "과제에 쫓기던 다리들이 생각보다 빨라서 해마다 놀라요.",
-    "완주 도장 찍힌 번호표가 하나 떨어져 있던데, 주인이 아쉬워하겠네요."
-   ],
-   "en": {
-    "n": "Festival marathon neighbor",
-    "role": "A local who runs with students every year",
-    "lines": [
-     "I live nearby. During the spring festival I run the marathon with the students.",
-     "Legs that were chasing deadlines turn out faster than I expect, every single year.",
-     "I saw a race bib with a finisher's stamp on the ground. Its owner must miss it."
-    ]
-   }
-  },
-  {
-   "id": "wind-sign-student",
-   "icon": "🎐",
-   "n": "안내판 설계팀 학생",
-   "role": "창작 인물, 읽기 쉬운 안내판을 만드는 캡스톤 팀원",
-   "at": {
-    "near": "^학생회관$"
-   },
-   "trail": "wind-sign",
-   "lines": [
-    "처음 오는 사람에게 약어만 적힌 표지판은 수수께끼 같겠죠?",
-    "큰 글씨와 그림을 같이 넣고, 가상 바람 시험도 비교해 보려고 해요.",
-    "학교 안의 네 장소를 걸으면서 모형 설계 기록을 완성해 볼래요?"
-   ],
-   "after": [
-    "반복해서 확인하고 기록을 남겨 줘서 고마워요. 다음 팀도 비교를 이어갈 수 있겠어요.",
-    "누구든 길을 쉽게 찾을 수 있도록 만드는 게 우리 창작 프로젝트의 목표예요."
-   ],
-   "en": {
-    "n": "Sign design team student",
-    "role": "Fictional character on a capstone team designing readable signs",
-    "lines": [
-     "A sign full of abbreviations must feel like a riddle to first-time visitors, right?",
-     "We're adding large text and pictograms and comparing simulated wind tests.",
-     "Want to walk to four campus locations and finish the model's design record?"
-    ],
-    "after": [
-     "Thanks for repeating the comparison and keeping records. The next team can build on them.",
-     "Our fictional project's goal is to help everyone find their way."
-    ]
-   }
-  },
-  {
-   "id": "wind-sign-reviewer",
-   "icon": "📋",
-   "n": "모형 기록 도우미",
-   "role": "창작 인물, 시험 기록을 정리하는 학생",
-   "at": {
-    "near": "^공동실험실습관$"
-   },
-   "find": "wind-sign-card",
-   "lines": [
-    "한 번 측정한 결과보다 반복한 기록이 더 도움이 돼요.",
-    "게임 속 비교 기록 카드가 이 건물 밖 어딘가에 있어요.",
-    "실제 실험실에 들어갈 필요는 없어요. 산책하면서 찾아보세요."
-   ],
-   "en": {
-    "n": "Model record helper",
-    "role": "Fictional student organizing test notes",
-    "lines": [
-     "Repeated measurements are more useful than just one result.",
-     "The in-game comparison card is somewhere outside this building.",
-     "No need to enter a real lab. Look for it while exploring."
-    ]
-   }
-  }
- ],
- "clubs": [
-  null,
-  null,
-  null,
-  null,
-  {
-   "n": "자작자동차 동아리 Auto-Mania",
-   "d": "직접 설계한 차를 깎고 용접해 대학생 자작자동차대회에 나간다. 천막 옆에 바퀴 하나가 서 있다.",
-   "en": {
-    "n": "Auto-Mania student car club",
-    "d": "They design, machine and weld their own car for the national student formula contest. A spare wheel leans against the tent."
-   }
-  },
-  null
- ]
+    null
+  ]
 }
