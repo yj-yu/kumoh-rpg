@@ -259,6 +259,65 @@
      }
     }
    ]
+  },
+  {
+   "id": "fairrepair",
+   "icon": "🛠️",
+   "n": "엔지니어링 페어 수리팀",
+   "d": "게임 창작: 전시 전날, 모형 운반 카트가 멈췄다. 캠퍼스에서 팀원들과 원인을 찾고 모의 전시를 준비한다.",
+   "color": "#256b70",
+   "xp": 180,
+   "en": {
+    "n": "Engineering Fair Repair Crew",
+    "d": "Fictional game story: a model transport cart stops the day before the fair. Team up to diagnose it and prepare a mock exhibit."
+   },
+   "steps": [
+    {
+     "b": "오름관 3동",
+     "t": "오름관 3동 앞에서 팀원 만나기(E)",
+     "say": "바퀴가 안 도는 모형 카트를 보며 친구가 웃는다. ‘발표 슬라이드는 달리는데 카트는 멈췄네.’",
+     "en": {
+      "t": "Meet your teammate outside Oreum Hall 3 (E)",
+      "say": "Your friend looks at the stalled model cart. 'The slides run just fine. The cart, not so much.'"
+     }
+    },
+    {
+     "b": "금오공과대학교 디지털관",
+     "t": "디지털관 앞에서 모의 오류 기록 확인(E)",
+     "say": "가상의 로그에서 출발 신호와 정지 신호가 겹친 줄을 찾았다. 팀의 점검표에 표시한다.",
+     "en": {
+      "t": "Review the simulated error log outside Digital Hall (E)",
+      "say": "The fictional log shows overlapping start and stop signals. You mark the team checklist."
+     }
+    },
+    {
+     "b": "공동실험실습관",
+     "t": "공동실험실습관 앞에서 모형 점검 카드 받기(E)",
+     "say": "팀원이 건네준 종이 모형으로 설명을 다시 맞춘다. 실제 장비에는 손대지 않는다.",
+     "en": {
+      "t": "Collect a model inspection card outside the Shared Lab (E)",
+      "say": "You rehearse the explanation with a paper model from a teammate. No real equipment is involved."
+     }
+    },
+    {
+     "b": "학생회관",
+     "t": "학생회관에서 관람객 눈높이로 설명 다듬기(E)",
+     "say": "친구가 묻는다. ‘그런데 이걸 왜 만들었어?’ 제일 중요한 질문이 빠져 있었다.",
+     "en": {
+      "t": "Simplify your exhibit pitch at the Student Union (E)",
+      "say": "A friend asks, 'But why did you build it?' You had left out the most important question."
+     }
+    },
+    {
+     "b": "금오공대 체육관",
+     "t": "체육관 앞에서 모의 전시 발표 마치기(E)",
+     "say": "종이 카트가 무대까지 무사히 도착했다. 팀원들이 손뼉을 친다. 오늘의 성과는 고장 기록까지 포함이다.",
+     "en": {
+      "t": "Finish the mock exhibit pitch outside the Gym (E)",
+      "say": "The paper cart reaches the stage. Your teammates applaud. Even the failure log is part of today's achievement."
+     }
+    }
+   ]
   }
  ]
 }
